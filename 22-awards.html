@@ -19,7 +19,7 @@
   the verified listing.
 
   SIZE  desktop: 450 (three across; 470 at a 980 window)
-        mobile:  ~520 at 300-320px wide (stacked rows)
+        mobile:  ~840 at 300px wide, ~715 at 320 (stacked rows)
 -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,6 +51,17 @@
   .pic img { max-height: 86px; max-width: 100%; width: auto; height: auto; filter: drop-shadow(0 8px 14px rgba(26,26,26,.16)); }
 
   .txt { width: 100%; min-width: 0; }
+  /* BusinessRate two years running: 2025 tilted behind, 2026 in front. */
+  .duo { position: relative; display: block; height: var(--duo-h, 84px); aspect-ratio: 1.08; flex: none; }
+  .duo img {
+    position: absolute; bottom: 0; height: 100%; width: auto;
+    max-height: none; max-width: none; margin: 0;
+    transform-origin: 50% 100%;
+    transition: transform .35s var(--ease);
+  }
+  .duo .back  { left: 0;  transform: rotate(-9deg) scale(.9); filter: brightness(.95) drop-shadow(0 6px 10px rgba(26,26,26,.18)); }
+  .duo .front { right: 0; transform: rotate(4deg); filter: drop-shadow(0 8px 14px rgba(26,26,26,.22)); }
+  .pic .duo { --duo-h: 86px; }
   .by {
     margin: 0 0 5px; font-size: 11px; font-weight: 700;
     letter-spacing: .12em; text-transform: uppercase; color: var(--blue);
@@ -88,6 +99,7 @@
     .txt { flex: 1 1 auto; }
     .pic { height: auto; width: 78px; margin: 0; flex: none; }
     .pic img { max-height: 76px; }
+    .pic .duo { --duo-h: 70px; }
     .by { font-size: 10px; margin-bottom: 3px; }
     .award h3 { font-size: 15.5px; margin-bottom: 4px; }
     .why { font-size: 12.5px; line-height: 1.45; }
@@ -130,14 +142,13 @@
 
       <article class="award" data-reveal data-reveal-delay="90">
         <span class="pic">
-          <img src="https://static.wixstatic.com/media/dca1c2_5617a240d6644d82887c9c24e819fcad~mv2.png/v1/fit/w_240,h_240,al_c,q_85,enc_auto/award-2026.png"
-               alt="Best of 2026 Award Winner badge from BusinessRate">
+          <span class="duo"><img class="back" src="assets/award-businessrate-2025.png" alt="Best of 2025 Award Winner, BusinessRate"><img class="front" src="https://static.wixstatic.com/media/dca1c2_5617a240d6644d82887c9c24e819fcad~mv2.png/v1/fit/w_240,h_240,al_c,q_85,enc_auto/award-2026.png" alt="Best of 2026 Award Winner, BusinessRate"></span>
         </span>
         <div class="txt">
-          <p class="by">BusinessRate &middot; 2026</p>
-        <h3>Best of 2026 Nutritionist, Butler County, Ohio</h3>
-        <p class="why">Powered by Google Reviews &mdash; straight from what real clients say about
-          working with Tanya.</p>
+          <p class="by">BusinessRate &middot; 2025 &amp; 2026</p>
+        <h3>Best of 2025 &amp; 2026 Nutritionist, Butler County, Ohio</h3>
+        <p class="why">Two years running, powered by Google Reviews &mdash; straight from what real
+          clients say about working with Tanya.</p>
         </div>
       </article>
 

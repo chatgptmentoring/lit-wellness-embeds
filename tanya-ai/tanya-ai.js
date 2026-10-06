@@ -252,7 +252,7 @@
     if (!document.querySelector('link[data-tanya-ai-css]')) {
       var css = document.createElement('link');
       css.rel = 'stylesheet';
-      css.href = BASE + 'tanya-ai.css?v=4';
+      css.href = BASE + 'tanya-ai.css?v=5';
       css.setAttribute('data-tanya-ai-css', '');
       document.head.appendChild(css);
     }
@@ -632,9 +632,16 @@
           '</div>' +
         '</article>'
       );
-      var img = card.querySelector('img');
-      if (safeUrl(it.img)) { img.src = it.img; img.alt = String(it.alt || ''); }
-      else card.querySelector('.tai-ov-pic').remove();
+      var pic = card.querySelector('.tai-ov-pic');
+      var img = pic.querySelector('img');
+      var pair = (it.imgs || []).filter(function (x) { return x && safeUrl(x.src); });
+      if (pair.length === 2) {
+        // Two years of the same award: back one tilted behind the front one.
+        pic.innerHTML = '<span class="tai-ov-duo"><img class="back" alt=""><img class="front" alt=""></span>';
+        var two = pic.querySelectorAll('img');
+        pair.forEach(function (x, n) { two[n].src = x.src; two[n].alt = String(x.alt || ''); });
+      } else if (safeUrl(it.img)) { img.src = it.img; img.alt = String(it.alt || ''); }
+      else pic.remove();
       card.querySelector('.tai-ov-by').textContent = it.by || '';
       card.querySelector('.tai-ov-name').textContent = it.title || '';
       card.querySelector('.tai-ov-why').textContent = it.why || '';

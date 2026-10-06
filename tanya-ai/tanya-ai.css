@@ -385,6 +385,13 @@
   max-height: 150px; max-width: 100%; width: auto; height: auto;
   filter: drop-shadow(0 10px 16px rgba(26, 26, 26, .18));
 }
+.tai .tai-ov-duo { position: relative; display: block; height: 150px; aspect-ratio: 1.08; }
+.tai .tai-ov-duo img {
+  position: absolute; bottom: 0; height: 100%; width: auto; max-height: none; max-width: none;
+  transform-origin: 50% 100%;
+}
+.tai .tai-ov-duo .back  { left: 0;  transform: rotate(-9deg) scale(.9); filter: brightness(.95) drop-shadow(0 8px 12px rgba(26,26,26,.18)); }
+.tai .tai-ov-duo .front { right: 0; transform: rotate(4deg); filter: drop-shadow(0 10px 16px rgba(26,26,26,.22)); }
 .tai .tai-ov-by {
   font-size: 11.5px; font-weight: 700; letter-spacing: .12em;
   text-transform: uppercase; color: var(--tai-blue); margin-bottom: 6px; text-align: center;
@@ -411,6 +418,8 @@
   .tai .tai-ov-item { flex-direction: row; align-items: center; text-align: left; gap: 14px; padding: 14px; }
   .tai .tai-ov-pic { height: auto; width: 84px; margin: 0; flex: none; }
   .tai .tai-ov-pic img { max-height: 84px; }
+  .tai .tai-ov-duo { height: 80px; }
+  .tai .tai-ov-duo img { max-height: none; }
   .tai .tai-ov-body { flex: 1 1 auto; min-width: 0; }
   .tai .tai-ov-by, .tai .tai-ov-name, .tai .tai-ov-why { text-align: left; }
   .tai .tai-ov-by { font-size: 10px; margin-bottom: 3px; }
