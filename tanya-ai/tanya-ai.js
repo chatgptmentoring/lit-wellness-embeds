@@ -53,8 +53,8 @@
     JOURNAL_LINK:      { label: 'The Mindful Me Journey',                  icon: 'journal', url: SITE + '/the-mindful-me-journey', kind: 'soft' },
     CTA_MINDFUL:       { label: 'The 5-Week Mindful Me Program',           icon: 'leaf',   url: SITE + '/mindful-coaching-program', kind: 'blue' },
     CTA_INTENSIVE:     { label: 'The 4-Month Coaching Intensive',          icon: 'leaf',   url: SITE + '/coaching-intensive', kind: 'blue' },
-    CTA_STRATEGY_CALL: { label: 'Schedule a Free Strategy Session',        icon: 'call',   url: 'https://secure.gethealthie.com/appointments/embed_appt?dietitian_id=420052&require_offering=true&offering_id=76499&hide_package_images=false&primary_color=355d80', kind: 'primary' },
-    CTA_INSURANCE:     { label: 'Check Your Insurance Coverage',           icon: 'shield', url: 'https://signup.faynutrition.com/book/tanya-jolliffe/ddfa1a', kind: 'blue' },
+    CTA_STRATEGY_CALL: { label: 'Book Free Consultation',                  icon: 'call',   url: 'https://secure.gethealthie.com/appointments/embed_appt?dietitian_id=420052&require_offering=true&offering_id=76499&hide_package_images=false&primary_color=355d80', kind: 'primary' },
+    CTA_INSURANCE:     { label: 'Check Your Insurance',                    icon: 'shield', url: 'https://signup.faynutrition.com/book/tanya-jolliffe/ddfa1a', kind: 'blue' },
     CTA_RESOURCES:     { label: 'Free Tools',                              icon: 'spark',  url: SITE + '/free-resources', kind: 'soft' }
   };
 

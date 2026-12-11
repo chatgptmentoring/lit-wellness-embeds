@@ -224,7 +224,7 @@ Pages *without* assigned keywords (`/speaking`, `/books`, `/faq`, `/contact`,
 | 10 insurance steps | **no — native H2 required above** | coverage wording must not be strengthened |
 | 11 books | yes | Food Isn't the Problem featured with paperback + Kindle links; Mindful Me Journey below |
 | 12 hero visual | n/a — no text at all | **H1 stays native Wix**; place beside it |
-| 13 hero (full) | optional | Replaces 12 + the native hero copy. Buttons: Schedule a Free Strategy Session (Healthie) + Connect Now Using Insurance (Fay). Use `?native-h1` to hide its headline + eyebrow and keep a real Wix H1 above it. Without the parameter the homepage loses its H1 keywords (*nutrition support*, *strict diets*) |
+| 13 hero (full) | optional | Replaces 12 + the native hero copy. Buttons: Book Free Consultation (Healthie) + Check Your Insurance (Fay). Use `?native-h1` to hide its headline + eyebrow and keep a real Wix H1 above it. Without the parameter the homepage loses its H1 keywords (*nutrition support*, *strict diets*) |
 
 ### Deliberately NOT embedded
 
