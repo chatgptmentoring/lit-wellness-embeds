@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — What Event Hosts Say</title>
+
+<!--
+  WHAT EVENT HOSTS SAY — the four event-host testimonials from the old
+  /speaking page, word for word, as one quote at a time.
+  Desktop: the hosts are listed on the left; click one to read it.
+  Phones: previous / next buttons and dots under the quote.
+  Every quote sits in the same grid cell, so the height is the tallest
+  quote and never jumps. Rotates every 9 seconds until a visitor
+  touches it; never rotates for reduced-motion visitors.
+
+  SIZE: desktop 700 / mobile 830. Paint the Wix section #FFFFFF.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+
+<style>
+  html { background: var(--white) !important; }
+  body { background: transparent; }
+
+  .wrap { padding: 72px 0; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .eyebrow {
+    color: var(--terracotta);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); margin-top: 12px; }
+
+  /* Host list (desktop) */
+  .hosts { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 8px; }
+  .host {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 14px;
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease);
+  }
+  .host:hover { background: var(--sand); }
+  .host[aria-selected="true"] {
+    background: var(--white);
+    border-color: var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+  .avatar {
+    flex: none;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--blue-wash);
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: .04em;
+    transition: background-color .25s var(--ease), color .25s var(--ease);
+  }
+  .host[aria-selected="true"] .avatar { background: var(--terracotta); color: var(--white); }
+  .host b { display: block; font-weight: 600; font-size: 15px; line-height: 1.3; }
+  .host span { display: block; font-size: 13px; line-height: 1.4; color: var(--grey); }
+
+  /* Quote card */
+  .card {
+    position: relative;
+    background: var(--sand);
+    border-radius: 18px;
+    padding: 56px 56px 40px;
+  }
+  .card::before {
+    content: '\201C';
+    position: absolute;
+    top: 6px; left: 40px;
+    font-family: var(--font-display);
+    font-size: 120px;
+    line-height: 1;
+    color: var(--terracotta-2);
+    opacity: .9;
+  }
+  .slides { display: grid; }
+  .slide {
+    grid-area: 1 / 1;
+    margin: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s linear .22s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .slide.on {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity .45s var(--ease) .2s, transform .45s var(--ease) .2s, visibility 0s;
+  }
+  .slide blockquote {
+    margin: 18px 0 0;
+    font-family: var(--font-display);
+    font-size: 22px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .slide figcaption { margin-top: 22px; }
+  .slide figcaption b { display: block; font-weight: 700; font-size: 16px; }
+  .slide figcaption span { display: block; font-size: 14px; color: var(--grey); }
+
+  .foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+  .dots { display: flex; gap: 6px; }
+  .dots i {
+    width: 8px; height: 8px; border-radius: 999px;
+    background: var(--tan);
+    transition: width .3s var(--ease), background-color .3s var(--ease);
+  }
+  .dots i.on { width: 22px; background: var(--blue); }
+  .arrows { display: flex; gap: 8px; }
+  .arrow {
+    width: 42px; height: 42px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    border: 1.5px solid var(--blue);
+    background: transparent;
+    color: var(--blue);
+    cursor: pointer;
+    transition: background-color .2s var(--ease), color .2s var(--ease);
+  }
+  .arrow.next { background: var(--blue); color: var(--white); }
+  .arrow:hover { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--white); }
+  .arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 48px 0; }
+    .layout { grid-template-columns: 1fr; gap: 22px; }
+    .hosts { display: none; }
+    .card { padding: 44px 22px 22px; border-radius: 14px; }
+    .card::before { font-size: 92px; left: 18px; top: 2px; }
+    .slide blockquote { font-size: 17px; line-height: 1.55; margin-top: 12px; }
+    .slide figcaption { margin-top: 16px; }
+    .slide figcaption b { font-size: 15px; }
+    .slide figcaption span { font-size: 13px; }
+    .foot { margin-top: 18px; padding-top: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell layout">
+
+    <div>
+      <p class="eyebrow">In their words</p>
+      <div class="h2">What event hosts <em>say</em></div>
+      <p class="p2 lede">Feedback from organizations and communities Tanya has spoken for.</p>
+      <ul class="hosts" role="tablist" aria-label="Event hosts">
+        <li><button class="host" role="tab" type="button" data-i="0"><span class="avatar" aria-hidden="true">KR</span><span><b>Karla Raab</b><span>Client Services Director</span></span></button></li>
+        <li><button class="host" role="tab" type="button" data-i="1"><span class="avatar" aria-hidden="true">LF</span><span><b>Liz Faison</b><span>CEO and Summit Host</span></span></button></li>
+        <li><button class="host" role="tab" type="button" data-i="2"><span class="avatar" aria-hidden="true">RD</span><span><b>RaeLynn DeAngelis</b><span>Founder/Executive Director</span></span></button></li>
+        <li><button class="host" role="tab" type="button" data-i="3"><span class="avatar" aria-hidden="true">KH</span><span><b>Keara Heard</b><span>Mosaic Women’s Ministry Leader</span></span></button></li>
+      </ul>
+    </div>
+
+    <div class="card" aria-roledescription="carousel" aria-label="Testimonials">
+      <div class="slides" aria-live="polite">
+        <figure class="slide">
+          <blockquote>“Tanya is one of our outstanding presenters at the PCC on the topic of Healthy Pregnancy- Body, Mind, and Spirit. She consistently receives great ratings from those in attendance due to her content and rapport with the clients. Tanya is an organized and dedicated presenter who is very engaging! I highly recommend her as a presenter on this topic!”</blockquote>
+          <figcaption><b>Karla Raab</b><span>Client Services Director</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote>“Tanya delivered a message of compassion and hope. She shared her own journey with transparency and passion. She knows her stuff and was able to effectively communicate her message while giving our listeners hope.”</blockquote>
+          <figcaption><b>Liz Faison</b><span>CEO and Summit Host</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote>“Tanya is a top-notch speaker! She engages audiences from start to finish. She has spoken at several events through our organization over the years, and each time Tanya presents, I come away learning something new. She is very knowledgeable and passionate and speaks with authority over the topics she presents. I highly recommend her as a speaker for your event.”</blockquote>
+          <figcaption><b>RaeLynn DeAngelis</b><span>Founder/Executive Director</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote>“Tanya was a guest speaker at our Thursday night women’s ministry meeting. She was AMAZING! She educated our ladies in a way that left everyone thinking about making healthier choices to give up the fad dieting plans and to make healthier changes daily. Some women have even incorporated her suggestions from her book into their recovery goals.”</blockquote>
+          <figcaption><b>Keara Heard</b><span>Mosaic Women’s Ministry Leader</span></figcaption>
+        </figure>
+      </div>
+      <div class="foot">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="arrows">
+          <button class="arrow prev" type="button" aria-label="Previous testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button class="arrow next" type="button" aria-label="Next testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var slides = document.querySelectorAll('.slide');
+  var hosts = document.querySelectorAll('.host');
+  var dots = document.querySelectorAll('.dots i');
+  var n = slides.length, cur = 0, timer = null, touched = false;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show(i) {
+    cur = (i + n) % n;
+    for (var k = 0; k < n; k++) {
+      var on = k === cur;
+      slides[k].classList.toggle('on', on);
+      slides[k].setAttribute('aria-hidden', on ? 'false' : 'true');
+      dots[k].classList.toggle('on', on);
+      hosts[k].setAttribute('aria-selected', on ? 'true' : 'false');
+      hosts[k].tabIndex = on ? 0 : -1;
+    }
+  }
+  function stop() { touched = true; if (timer) { clearInterval(timer); timer = null; } }
+  function start() {
+    if (still || touched || timer) return;
+    timer = setInterval(function () { show(cur + 1); }, 9000);
+  }
+
+  document.querySelector('.prev').addEventListener('click', function () { stop(); show(cur - 1); });
+  document.querySelector('.next').addEventListener('click', function () { stop(); show(cur + 1); });
+  Array.prototype.forEach.call(hosts, function (h) {
+    h.addEventListener('click', function () { stop(); show(+h.getAttribute('data-i')); });
+    h.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); stop(); show(cur + 1); hosts[cur].focus(); }
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); stop(); show(cur - 1); hosts[cur].focus(); }
+    });
+  });
+
+  // Swipe on phones.
+  var x0 = null;
+  var card = document.querySelector('.card');
+  card.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  card.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { stop(); show(cur + (dx < 0 ? 1 : -1)); }
+    x0 = null;
+  });
+
+  // Pause while the visitor is reading or pointing.
+  card.addEventListener('mouseenter', function () { if (timer) { clearInterval(timer); timer = null; } });
+  card.addEventListener('mouseleave', start);
+
+  show(0);
+  start();
+})();
+</script>
+<script src="shared/embed.js"></script>
+</body>
+</html>

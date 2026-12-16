@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Tanya on Stage</title>
+
+<!--
+  TANYA ON STAGE — photo gallery for /speaking.
+  Decorative: the heading is a styled div, not an <h2>, and the
+  captions only repeat what the page's native "Past Events and
+  Recordings" text already says. Photos are from Tanya's Wix Media
+  Manager (the old /speaking slider) and are used only here.
+
+  LAYOUT: desktop two wide photos over three. Phones: a swipe rail with
+  dots and arrows (shared/rail-nav.js), so the height stays fixed.
+  SIZE: desktop 760 / mobile 470. Paint the Wix section #FFFFFF.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+
+<style>
+  html { background: var(--white) !important; }
+  body { background: transparent; }
+
+  .wrap { padding: 64px 0; }
+
+  .head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 28px;
+  }
+  .eyebrow {
+    color: var(--terracotta);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { max-width: 400px; color: var(--grey); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 300px 210px;
+    gap: 12px;
+  }
+  .tile {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--sand);
+    grid-column: span 2;
+  }
+  .tile.wide { grid-column: span 3; }
+  .tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s var(--ease);
+  }
+  .tile:hover img { transform: scale(1.04); }
+  .tile figcaption {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 44px 18px 14px;
+    background: linear-gradient(to top, rgba(21,39,57,.82), rgba(21,39,57,0));
+    color: var(--white);
+  }
+  .tile figcaption b {
+    display: block;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  .tile figcaption span {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--tan);
+  }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 44px 0 40px; }
+    .head { display: block; margin-bottom: 18px; }
+    .lede { margin-top: 8px; }
+    .grid { grid-template-rows: none; }
+    .rail > .tile { flex: 0 0 86%; height: 220px; }
+    .tile figcaption { padding: 36px 14px 12px; }
+    .tile figcaption b { font-size: 14px; }
+    .tile figcaption span { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">On stage</p>
+        <div class="h2">Moments from Tanya’s <em>events</em></div>
+      </div>
+      <p class="p2 lede">Conferences, panels, workshops and community events where Tanya has spoken.</p>
+    </div>
+
+    <div class="grid rail" data-rail-nav="photo">
+      <figure class="tile wide">
+        <img alt="Tanya Fasnacht Jolliffe at the podium moderating a panel at the Health 2.0 Conference"
+             src="https://static.wixstatic.com/media/dca1c2_e27ba7be27c44a3d9ee53f0d001331f1~mv2.jpg/v1/fill/w_1000,h_640,al_c,q_85,enc_auto/dca1c2_e27ba7be27c44a3d9ee53f0d001331f1~mv2.jpg"
+             style="object-position: 30% 50%;">
+        <figcaption><b>Health 2.0 Conference</b><span>Panel moderator · Las Vegas, 2023</span></figcaption>
+      </figure>
+      <figure class="tile wide">
+        <img alt="Tanya Fasnacht Jolliffe on a Women In Trucking panel in 2023"
+             src="https://static.wixstatic.com/media/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg/v1/fill/w_1000,h_640,al_c,q_85,enc_auto/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg">
+        <figcaption><b>Women In Trucking panel</b><span>Driver health and wellness · 2023</span></figcaption>
+      </figure>
+      <figure class="tile">
+        <img alt="Tanya Fasnacht Jolliffe presenting at the WorkForce Builders Conference"
+             src="https://static.wixstatic.com/media/a69819_7a54405fbc7d4018b89186fa19bd9619~mv2.jpg/v1/fill/w_700,h_480,al_c,q_85,enc_auto/a69819_7a54405fbc7d4018b89186fa19bd9619~mv2.jpg"
+             style="object-position: 55% 30%;">
+        <figcaption><b>WorkForce Builders Conference</b><span>Group presenter</span></figcaption>
+      </figure>
+      <figure class="tile">
+        <img alt="Tanya Fasnacht Jolliffe at her table at a community health fair"
+             src="https://static.wixstatic.com/media/a69819_9ef4da74797e4b6d880ce03c65de8cb9~mv2_d_2507_1908_s_2.jpg/v1/fill/w_700,h_480,al_c,q_85,enc_auto/a69819_9ef4da74797e4b6d880ce03c65de8cb9~mv2_d_2507_1908_s_2.jpg"
+             style="object-position: 50% 25%;">
+        <figcaption><b>Community health fair</b><span>Health and wellness outreach</span></figcaption>
+      </figure>
+      <figure class="tile">
+        <img alt="Tanya Fasnacht Jolliffe moderating a panel at the Women In Trucking Accelerate! Conference and Expo 2022"
+             src="https://static.wixstatic.com/media/dca1c2_f794afa13ece45ab9efe1c31d6f8b238~mv2.jpeg/v1/fill/w_700,h_480,al_c,q_85,enc_auto/dca1c2_f794afa13ece45ab9efe1c31d6f8b238~mv2.jpeg">
+        <figcaption><b>Accelerate! Conference &amp; Expo</b><span>Women In Trucking · Dallas, 2022</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<script src="shared/rail-nav.js"></script>
+<script src="shared/embed.js"></script>
+</body>
+</html>

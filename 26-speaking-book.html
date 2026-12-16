@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Book Tanya to Speak</title>
+
+<!--
+  BOOK TANYA TO SPEAK — closing call to action for /speaking.
+  A blue band with Tanya's headshot, what she offers, and the booking
+  buttons. Decorative: no <h> tags. The page's native text keeps its
+  own links to Contact, the bio, the one-sheet and the media kit.
+
+  SIZE: desktop 600 / mobile 980. Paint the Wix section #355D80 so the
+  band runs edge to edge. The glows stay inside the 980px frame, so its
+  edges are exactly #355D80.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+
+<style>
+  html {
+    background:
+      radial-gradient(300px 260px at 30% 55%, rgba(216,195,165,.16), rgba(216,195,165,0) 70%),
+      radial-gradient(300px 220px at 70% 25%, rgba(193,99,63,.18), rgba(193,99,63,0) 70%),
+      var(--blue) !important;
+  }
+  html, body { min-height: 100%; }
+  body { background: transparent; color: var(--white); }
+
+  .wrap { padding: 72px 0; }
+  .layout {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+
+  .photo { position: relative; margin: 0; }
+  .photo::before {
+    content: '';
+    position: absolute;
+    inset: 16px -16px -16px 16px;
+    border: 1.5px solid rgba(216,195,165,.7);
+    border-radius: 18px;
+  }
+  .photo img {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: 50% 18%;
+    border-radius: 18px;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,.55);
+  }
+
+  .eyebrow {
+    color: var(--tan);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 { color: var(--white); font-size: 44px; }
+  .h2 em { font-style: italic; color: var(--tan); }
+  .lede { color: rgba(255,255,255,.82); margin-top: 16px; max-width: 560px; }
+
+  .offers {
+    list-style: none;
+    margin: 22px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .offers li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.16);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .offers svg { width: 15px; height: 15px; fill: none; stroke: var(--tan); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 20px; }
+  .links a {
+    color: rgba(255,255,255,.88);
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-bottom: 1px solid rgba(216,195,165,.5);
+    padding-bottom: 2px;
+  }
+  .links a:hover { color: var(--white); border-bottom-color: var(--tan); }
+  .links svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+  .links a:hover svg { transform: translateX(3px); }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 48px 0 52px; }
+    .layout { grid-template-columns: 1fr; gap: 34px; }
+    .photo { margin-right: 16px; }
+    .photo img { height: 250px; object-position: 50% 14%; }
+    .photo::before { inset: 12px -12px -12px 12px; }
+    .h2 { font-size: 30px; }
+    .lede { margin-top: 12px; }
+    .offers { gap: 8px; margin-top: 18px; }
+    .offers li { font-size: 13px; padding: 7px 12px; }
+    .actions { flex-direction: column; margin-top: 24px; }
+    .actions .btn { width: 100%; padding: 16px 12px; font-size: 15px; text-align: center; }
+    .links { gap: 10px 20px; margin-top: 18px; }
+    .links a { font-size: 14px; }
+  }
+</style>
+</head>
+<body class="on-dark">
+
+<div class="wrap">
+  <div class="shell layout">
+    <figure class="photo">
+      <img alt="Tanya Fasnacht Jolliffe, RDN, LD, CIMHP"
+           src="https://static.wixstatic.com/media/dca1c2_95d18aee05a342dca266472f2cd64740~mv2.jpg/v1/fill/w_700,h_900,al_t,q_85,enc_auto/dca1c2_95d18aee05a342dca266472f2cd64740~mv2.jpg">
+    </figure>
+
+    <div>
+      <p class="eyebrow">Book Tanya to speak</p>
+      <div class="h2">Bring Tanya to your next <em>event or podcast</em></div>
+      <p class="p1 lede">Keynotes, workshops, panels and interviews on mindful eating, workplace wellness and driver health, for corporate teams, women’s groups, healthcare professionals and transportation organizations.</p>
+
+      <ul class="offers">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keynotes and workshops</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Panels and moderation</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Podcast, radio and summit interviews</li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn btn--primary" href="https://www.litwellnesssolutions.com/contact">Book Tanya to Speak</a>
+        <a class="btn btn--tertiary" href="https://www.litwellnesssolutions.com/_files/ugd/dca1c2_60520517a5944af880772397c1fb39ae.pdf" target="_blank" rel="noopener">Download the One-Sheet (PDF)</a>
+      </div>
+
+      <div class="links">
+        <a href="https://www.litwellnesssolutions.com/tanya-jolliffe-author-bio">Read Tanya’s full bio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://www.litwellnesssolutions.com/media-press-kit">Get the media kit <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

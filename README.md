@@ -122,6 +122,10 @@ touching.
 | 20 | `20-insurance-coverage.html` | ~3450 desktop (3720 at a 980 window) / ~4900 mobile | /insurance-coverage — the whole page: hero, steps, what we work on, first session, questions, CTA |
 | 21 | `21-food-isnt-the-problem.html` | ~4430 desktop (4660 at a 980 window) / ~5650 mobile | /food-isnt-the-problem — landing page for the new book, with an "Ask Tanya AI about this book" button |
 | 22 | `22-awards.html` | 450 desktop (470 at a 980 window) / ~840 mobile | Awards strip for any light section — Books, Speaking, About. Same three awards as the home hero, shown open |
+| 23 | `23-speaking-stages.html` | 64 desktop / 84 mobile | /speaking — slim band of event names under the hero. Section colour #223E56 |
+| 24 | `24-speaking-gallery.html` | 764 desktop / 561 mobile (swipe rail) | /speaking — "Moments from Tanya's events" photo gallery. Section colour #FFFFFF |
+| 25 | `25-speaking-testimonials.html` | 724 desktop / 779 mobile | /speaking — the four event-host testimonials, one at a time. Section colour #FFFFFF |
+| 26 | `26-speaking-book.html` | 663 desktop / ~1040 mobile | /speaking — closing "Bring Tanya to your next event or podcast" band. Section colour #355D80 |
 
 ### 16 — who we are video
 
@@ -156,7 +160,8 @@ poster until someone presses play, so the page never loads 32 YouTube
 players. Talks play in place (youtube-nocookie). Carries its own heading —
 /speaking has no assigned keywords, so no native H2 is needed.
 
-URL options: `?cat=driver` (or `eating`, `culture`, `podcast`, `story`)
+URL options: `?band=flat` paints one solid #1D3449 (for a full-width Wix
+section painted the same colour, as on the new /speaking). `?cat=driver` (or `eating`, `culture`, `podcast`, `story`)
 opens on one topic — e.g. `14-video-library.html?cat=driver` on
 /transportation-health. `?v=VIDEO_ID` opens on a specific talk.
 

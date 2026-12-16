@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Where Tanya Has Spoken</title>
+
+<!--
+  WHERE TANYA HAS SPOKEN — a slim blue band under the /speaking hero.
+  Event names scroll slowly; they pause on hover. Decorative only, no
+  heading. The names come from Tanya's own Past Events list, her photo
+  captions and her radio and podcast interviews; the events that matter
+  for search are in the page's native "Past Events and Recordings" text.
+
+  SIZE: desktop 64. Mobile 84 (the label sits above the names).
+  Paint the Wix section #223E56 so the band runs edge to edge.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+
+<style>
+  html { background: var(--blue-deep) !important; }
+  html, body { height: 100%; }
+  body { background: transparent; color: var(--white); }
+
+  .band {
+    height: 100%;
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .label {
+    flex: none;
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 100%;
+    padding: 0 26px 0 max(24px, calc((100vw - 1132px) / 2));
+    background: var(--blue-deep);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--tan);
+    white-space: nowrap;
+  }
+  .label::after {
+    content: '';
+    width: 1px;
+    height: 26px;
+    margin-left: 14px;
+    background: rgba(216,195,165,.35);
+  }
+
+  .viewport {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .viewport::before,
+  .viewport::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 60px;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .viewport::before { left: 0;  background: linear-gradient(to right, var(--blue-deep), rgba(34,62,86,0)); }
+  .viewport::after  { right: 0; background: linear-gradient(to left,  var(--blue-deep), rgba(34,62,86,0)); }
+
+  .track {
+    display: flex;
+    width: max-content;
+    animation: scroll 70s linear infinite;
+  }
+  .band:hover .track { animation-play-state: paused; }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .set { display: flex; }
+
+  .item {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 16px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.92);
+    white-space: nowrap;
+  }
+  .item::before {
+    content: '\2726';
+    color: var(--terracotta-2);
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+
+  @media (max-width: 749px) {
+    .band { flex-direction: column; align-items: stretch; justify-content: center; gap: 6px; }
+    .label {
+      height: auto;
+      padding: 0 20px;
+      justify-content: center;
+      font-size: 16px;
+      background: transparent;
+    }
+    .label::after { display: none; }
+    .viewport::before, .viewport::after { width: 34px; }
+    .item { font-size: 11px; padding: 0 12px; gap: 12px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .track { animation: none; width: 100%; }
+    .set   { flex-wrap: wrap; justify-content: center; row-gap: 6px; width: 100%; }
+    .set + .set { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="band" role="region" aria-label="Events where Tanya Fasnacht Jolliffe has spoken">
+  <div class="label">Tanya has spoken at</div>
+  <div class="viewport">
+    <div class="track">
+      <div class="set">
+        <span class="item">Health 2.0 Conference</span>
+        <span class="item">Women In Trucking Accelerate!</span>
+        <span class="item">IFAH Global Healthcare Conference</span>
+        <span class="item">Voices of Women Mega Summit</span>
+        <span class="item">Superhuman Summit</span>
+        <span class="item">The Unstoppable Woman World Summit</span>
+        <span class="item">WorkForce Builders Conference</span>
+        <span class="item">SiriusXM Women In Trucking Show</span>
+        <span class="item">The Healing Place Podcast</span>
+        <span class="item">WomELLE Female Founders Podcast</span>
+        <span class="item">Close Up Radio</span>
+      </div>
+      <!-- Second set is a visual copy for the seamless loop. -->
+      <div class="set" aria-hidden="true">
+        <span class="item">Health 2.0 Conference</span>
+        <span class="item">Women In Trucking Accelerate!</span>
+        <span class="item">IFAH Global Healthcare Conference</span>
+        <span class="item">Voices of Women Mega Summit</span>
+        <span class="item">Superhuman Summit</span>
+        <span class="item">The Unstoppable Woman World Summit</span>
+        <span class="item">WorkForce Builders Conference</span>
+        <span class="item">SiriusXM Women In Trucking Show</span>
+        <span class="item">The Healing Place Podcast</span>
+        <span class="item">WomELLE Female Founders Podcast</span>
+        <span class="item">Close Up Radio</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>
