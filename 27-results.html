@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Results</title>
+
+<!--
+  RESULTS BAND — /transportation-health.
+  Decorative: the heading is a styled div, not an <h2>. Every number
+  repeats the page's native "Case Studies" and "Why It Works" text
+  (Koch Companies results; 25% of fleet turnover tied to health).
+
+  SIZE: desktop 600 (4 across; 592 at a 980 window) / mobile ~930 at 320. Paint the Wix section #FFFFFF.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: var(--white) !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 64px 0; }
+
+  .head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 34px;
+  }
+  .eyebrow {
+    color: var(--terracotta);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); max-width: 380px; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+  .stat {
+    position: relative;
+    border-radius: 18px;
+    padding: 26px 22px 24px;
+    background: var(--sand);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 236px;
+    overflow: hidden;
+  }
+  .stat::after {
+    content: '';
+    position: absolute;
+    left: 24px; right: 24px; top: 0;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--terracotta-2);
+    opacity: .85;
+  }
+  .num {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 3.7vw, 44px);
+    line-height: 1;
+    color: var(--blue-deep);
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .num small { font-size: .55em; color: var(--grey); }
+  .num .to { font-size: .5em; color: var(--terracotta); font-family: var(--font-body); }
+  .what { margin-top: 16px; font-weight: 700; color: var(--ink, #1f2a33); font-size: 16px; line-height: 1.35; }
+  .note { margin-top: 8px; color: var(--grey); font-size: 14px; line-height: 1.5; }
+  .tag {
+    margin-top: auto;
+    padding-top: 16px;
+    font-size: 12px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--terracotta);
+  }
+
+  .stat.dark { background: var(--blue-deep); border-color: var(--blue-deep); }
+  .stat.dark::after { background: var(--tan); }
+  .stat.dark .num { color: var(--white); }
+  .stat.dark .what { color: var(--white); }
+  .stat.dark .note { color: rgba(255,255,255,.75); }
+  .stat.dark .tag { color: var(--tan); }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 52px 0; }
+    .head { display: block; margin-bottom: 24px; }
+    .lede { margin-top: 12px; }
+    .grid { grid-template-columns: 1fr; gap: 10px; }
+    .stat { min-height: 0; padding: 16px 18px 14px; }
+    .num { font-size: 30px; }
+    .num small { font-size: 19px; }
+    .num .to { font-size: 19px; }
+    .what { margin-top: 8px; font-size: 15px; }
+    .note { margin-top: 4px; font-size: 13.5px; }
+    .tag { padding-top: 8px; font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Proven results</p>
+        <div class="h2">Health and retention, <em>one conversation</em></div>
+      </div>
+      <p class="p2 lede">Results from Tanya’s four-year consulting engagement with Koch Companies, a nationwide transportation company.</p>
+    </div>
+
+    <div class="grid">
+      <div class="stat" data-reveal>
+        <div class="num">31%<span class="to">→</span>37%</div>
+        <div class="what">Driver engagement</div>
+        <div class="note">More drivers taking part in health and wellness initiatives.</div>
+        <div class="tag">Koch Companies</div>
+      </div>
+      <div class="stat" data-reveal>
+        <div class="num">43%<span class="to">→</span>74%</div>
+        <div class="what">Driver retention</div>
+        <div class="note">Stronger workforce stability and compliance readiness.</div>
+        <div class="tag">Koch Companies</div>
+      </div>
+      <div class="stat" data-reveal>
+        <div class="num">16%<small>lower</small></div>
+        <div class="what">Overall PMPM costs</div>
+        <div class="note">Including 19% less medical spending and 7% less pharmacy spending.</div>
+        <div class="tag">Koch Companies</div>
+      </div>
+      <div class="stat dark" data-reveal>
+        <div class="num">25%</div>
+        <div class="what">of fleet turnover is tied to health and medical issues</div>
+        <div class="note">Treat health and retention as one conversation.</div>
+        <div class="tag">Why it matters</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

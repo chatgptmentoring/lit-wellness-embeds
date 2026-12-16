@@ -111,6 +111,11 @@
   .links svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
   .links a:hover svg { transform: translateX(3px); }
 
+  /* ?p=transport: no photo, centred column */
+  .layout.nophoto { grid-template-columns: 1fr; max-width: 820px; margin: 0 auto; text-align: center; }
+  .nophoto .eyebrow, .nophoto .offers, .nophoto .actions, .nophoto .links { justify-content: center; }
+  .nophoto .lede { margin-left: auto; margin-right: auto; }
+
   @media (max-width: 749px) {
     .wrap { padding: 48px 0 52px; }
     .layout { grid-template-columns: 1fr; gap: 34px; }
@@ -126,6 +131,9 @@
     .links { gap: 10px 20px; margin-top: 18px; }
     .links a { font-size: 14px; }
   }
+  /* ?p sets: centre the band vertically in the Wix box */
+  body.vc { display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body.vc > .wrap { width: 100%; }
 </style>
 </head>
 <body class="on-dark">
@@ -161,6 +169,59 @@
   </div>
 </div>
 
+<script>
+/* Per-page sets: ?p=transport (no photo, centred) or ?p=about. */
+(function () {
+  var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var SITE = 'https://www.litwellnesssolutions.com';
+  var SETS = {
+    transport: {
+      photo: null,
+      eyebrow: 'Free 20-minute consultation',
+      h2: 'Drive change in your fleet, <em>starting today</em>',
+      lede: 'Book your free 20-minute consultation below and discover how to build a transportation-specific, well-being-focused workplace culture that helps you:',
+      offers: ['Retain drivers', 'Improve safety', 'Reduce healthcare costs'],
+      primary: ['Well Driver Recertification Ready', SITE + '/recertification-ready-coaching'],
+      secondary: ['Workplace Culture Coaching', SITE + '/workplace-culture-coaching'],
+      links: [['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio'], ['Book Tanya to speak', SITE + '/speaking']]
+    },
+    about: {
+      photo: ['dca1c2_233ab4fed04f4a0093d1cf0c15fb333e~mv2.jpg', 'Tanya Fasnacht Jolliffe receiving the Health 2.0 Conference Visionaries Award', '66% 40%'],
+      eyebrow: 'Work with us',
+      h2: 'Ready to IGNITE <em>the change within?</em>',
+      lede: 'Book a free consultation for one-on-one nutrition counseling, or talk with Tanya about a wellness program for your team or your fleet.',
+      offers: ['Nutrition counseling, often covered by insurance', 'Corporate and workplace wellness', 'Transportation and driver health'],
+      primary: ['Book Free Consultation', SITE + '/contact'],
+      secondary: ['Capability Statement (PDF)', SITE + '/_files/ugd/dca1c2_2fded16658be49b78fb55d8e2bf6f3ce.pdf'],
+      links: [['Meet our founder', SITE + '/founder-tanya-jolliffe-dietitian-nutritionist'], ['See all awards', SITE + '/press-awards']]
+    }
+  };
+  var s = SETS[new URLSearchParams(location.search).get('p')];
+  if (!s) return;
+  document.body.classList.add('vc');
+  var layout = document.querySelector('.layout');
+  var fig = document.querySelector('.photo');
+  if (s.photo) {
+    var img = fig.querySelector('img');
+    img.src = 'https://static.wixstatic.com/media/' + s.photo[0] + '/v1/fill/w_1000,h_760,al_c,q_85,enc_auto/' + s.photo[0];
+    img.alt = s.photo[1];
+    img.style.objectPosition = s.photo[2];
+  } else {
+    fig.parentNode.removeChild(fig);
+    layout.classList.add('nophoto');
+  }
+  document.querySelector('.eyebrow').textContent = s.eyebrow;
+  document.querySelector('.h2').innerHTML = s.h2;
+  document.querySelector('.lede').textContent = s.lede;
+  document.querySelector('.offers').innerHTML = s.offers.map(function (t) { return '<li>' + TICK + t + '</li>'; }).join('');
+  var pdf = /\.pdf$/.test(s.secondary[1]);
+  document.querySelector('.actions').innerHTML =
+    '<a class="btn btn--primary" href="' + s.primary[1] + '">' + s.primary[0] + '</a>' +
+    '<a class="btn btn--tertiary" href="' + s.secondary[1] + '"' + (pdf ? ' target="_blank" rel="noopener"' : '') + '>' + s.secondary[0] + '</a>';
+  document.querySelector('.links').innerHTML = s.links.map(function (l) { return '<a href="' + l[1] + '">' + l[0] + ARROW + '</a>'; }).join('');
+})();
+</script>
 <script src="shared/embed.js"></script>
 </body>
 </html>

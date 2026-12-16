@@ -170,6 +170,36 @@
   </div>
 </div>
 
+<script>
+/* Per-page sets: ?p=transport (/transportation-health) or ?p=about (/about-us).
+   No ?p = the Speaking list above. Every name also appears in that page's native text. */
+(function () {
+  var SETS = {
+    transport: {
+      label: 'Trusted across transportation',
+      aria: 'Transportation organizations Tanya Fasnacht Jolliffe has worked with',
+      items: ['Women In Trucking', 'Rolling Strong', 'Koch Companies', 'SiriusXM Women In Trucking Show',
+              'Healthy Trucking Association of America', 'FIT DRIVERS Podcast', 'BCB Live! with Bob Perry',
+              'Accelerate! Conference & Expo', 'Redefining the Road Magazine']
+    },
+    about: {
+      label: 'Recognized by',
+      aria: 'Organizations that have recognized LIT Wellness Solutions',
+      items: ['IFAH Top 50 Healthcare Companies', 'Health 2.0 Visionaries Award', 'Manage HR Magazine',
+              'CIO Women Magazine', 'IAOTP Top Nutritionist of the Year', 'Corporate Vision Magazine',
+              'Best of Butler County', 'Influential Women', 'TIP Magazine']
+    }
+  };
+  var s = SETS[new URLSearchParams(location.search).get('p')];
+  if (!s) return;
+  document.querySelector('.label').textContent = s.label;
+  document.querySelector('.band').setAttribute('aria-label', s.aria);
+  var html = s.items.map(function (t) {
+    return '<span class="item">' + t.replace(/&/g, '&amp;') + '</span>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.set'), function (el) { el.innerHTML = html; });
+})();
+</script>
 <script src="shared/embed.js"></script>
 </body>
 </html>

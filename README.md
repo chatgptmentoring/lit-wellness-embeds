@@ -122,10 +122,11 @@ touching.
 | 20 | `20-insurance-coverage.html` | ~3450 desktop (3720 at a 980 window) / ~4900 mobile | /insurance-coverage — the whole page: hero, steps, what we work on, first session, questions, CTA |
 | 21 | `21-food-isnt-the-problem.html` | ~4430 desktop (4660 at a 980 window) / ~5650 mobile | /food-isnt-the-problem — landing page for the new book, with an "Ask Tanya AI about this book" button |
 | 22 | `22-awards.html` | 450 desktop (470 at a 980 window) / ~840 mobile | Awards strip for any light section — Books, Speaking, About. Same three awards as the home hero, shown open |
-| 23 | `23-speaking-stages.html` | 64 desktop / 84 mobile | /speaking — slim band of event names under the hero. Section colour #223E56 |
+| 23 | `23-speaking-stages.html` | 64 desktop / 84 mobile | /speaking — slim band of event names under the hero. Section colour #223E56. `?p=transport` = transportation names (label "Trusted across transportation"); `?p=about` = awarding bodies (label "Recognized by") |
 | 24 | `24-speaking-gallery.html` | 764 desktop / 561 mobile (swipe rail) | /speaking — "Moments from Tanya's events" photo gallery. Section colour #FFFFFF |
-| 25 | `25-speaking-testimonials.html` | 724 desktop / 779 mobile | /speaking — the four event-host testimonials, one at a time. Section colour #FFFFFF |
-| 26 | `26-speaking-book.html` | 663 desktop / ~1040 mobile | /speaking — closing "Bring Tanya to your next event or podcast" band. Section colour #355D80 |
+| 25 | `25-speaking-testimonials.html` | 724 desktop / 779 mobile | /speaking — the four event-host testimonials, one at a time. Section colour #FFFFFF. `?p=transport` = 3 fleet quotes (690 desktop, 656 at 980 / 760 mobile); `?p=about` = 5 client and partner quotes (780 desktop / 840 mobile) |
+| 26 | `26-speaking-book.html` | 663 desktop / ~1040 mobile | /speaking — closing "Bring Tanya to your next event or podcast" band. Section colour #355D80. `?p=transport` = no photo, centred fleet CTA (540 desktop / 670 mobile); `?p=about` = Health 2.0 photo, consultation + capability statement (690 desktop / 960 mobile) |
+| 27 | `27-results.html` | 600 desktop / ~1040 mobile | /transportation-health — "Proven results" stat cards (Koch Companies results, 25% of turnover tied to health). Section colour #FFFFFF |
 
 ### 16 — who we are video
 
