@@ -130,6 +130,7 @@ touching.
 | 28 | `28-natera.html` | 580 desktop / 760 mobile | /transportation-health — NATERA 2026 panel: group photo, the three topics, highlight video button (Vimeo). Section colour #FCF8ED |
 | 29 | `29-programs.html` | 555 desktop / 1190 mobile | /mindful-eating-freedom — four program cards, each linking to its program page. Section colour #FCF8ED |
 | 30 | `30-client-quotes.html` | 815 desktop / 810 mobile (swipe rail) | /mindful-eating-freedom — the client quotes from the old page, no names given. Section colour #FFFFFF. The page also uses `23?p=mindful` (64 / 84) and `26?p=mindful` (640 / 970) |
+| 31 | `31-culture-compare.html` | 650 desktop / 1370 mobile | /workplace-wellness — "Culture of wellness vs. workplace wellness" comparison, in the wording of the old infographic. Section colour #FCF8ED. The page also uses `23?p=corporate` (64 / 84), `25?p=corporate` (700 / 845), `26?p=corporate` (640 / 950) and `14?band=flat&cat=culture` |
 
 ### 16 — who we are video
 

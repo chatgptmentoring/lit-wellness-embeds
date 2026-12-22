@@ -170,7 +170,7 @@
 </div>
 
 <script>
-/* Per-page sets: ?p=transport (no photo, centred), ?p=about or ?p=mindful. */
+/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful or ?p=corporate. */
 (function () {
   var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -205,6 +205,16 @@
       primary: ['Check Your Insurance', 'https://provider.faynutrition.com/book/tanya-jolliffe/ddfa1a'],
       secondary: ['How Insurance Works', SITE + '/insurance-coverage'],
       links: [['The Mindful Me Journey', SITE + '/the-mindful-me-journey'], ['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio']]
+    },
+    corporate: {
+      photo: ['dca1c2_6d31a1c2634f4ecd81c716ebb83cd8d3~mv2.jpeg', 'Tanya Fasnacht Jolliffe leading a wellness workshop for a group', '92% 40%'],
+      eyebrow: 'Free 20-minute consultation',
+      h2: 'Turn wellness into a <em>competitive advantage</em>',
+      lede: 'Book your free consultation below and discover how a well-being-focused culture can help your company:',
+      offers: ['Attract top talent', 'Boost performance and retention', 'Cut costs'],
+      primary: ['Workplace Culture Coaching', SITE + '/workplace-culture-coaching'],
+      secondary: ['Transportation Health', SITE + '/transportation-health'],
+      links: [['See the health statistics', SITE + '/healthstatistics'], ['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio']]
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];

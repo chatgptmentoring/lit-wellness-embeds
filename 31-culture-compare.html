@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Culture of Wellness and Workplace Wellness compared</title>
+
+<!--
+  COMPARISON — /workplace-wellness.
+  Replaces the "Culture of Wellness versus Workplace Wellness" infographic.
+  The wording of each cell is the infographic's own.
+  Decorative: the heading is a styled div, not an <h2>. The page's native
+  "Culture of Wellness vs. Workplace Wellness" text makes the same points.
+
+  SIZE: see README. Paint the Wix section #FCF8ED.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FCF8ED !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 52px 0; }
+
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 30px; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  @media (min-width: 1000px) { .head .h2 { white-space: nowrap; } }
+  .lede { color: var(--grey); flex: 0 0 300px; }
+
+  /* Three columns: what is compared, the culture column, the program column. */
+  .cmp { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+  .cmp col.c0 { width: 17%; }
+  .cmp th, .cmp td { text-align: left; vertical-align: middle; font-weight: 400; }
+  .cmp thead th { padding: 20px 26px 16px; font-family: var(--font-display); font-size: 24px; line-height: 1.2; }
+  .cmp thead th small { display: block; margin-top: 4px; font-family: var(--font-body, Karla, sans-serif); font-size: 14px; color: inherit; opacity: .78; }
+  .cmp tbody th { padding: 17px 18px 17px 0; font-weight: 700; font-size: 15px; line-height: 1.4; color: var(--ink); }
+  .cmp td { padding: 17px 26px; font-size: 15.5px; line-height: 1.5; }
+  .cmp tbody th, .cmp td { border-top: 1px solid var(--border); }
+
+  .cmp .on { background: var(--blue-deep); color: var(--white); border-top-color: rgba(255,255,255,.16); }
+  .cmp thead .on { border-radius: 18px 18px 0 0; position: relative; }
+  .cmp thead .on::after { content: ''; position: absolute; left: 26px; right: 26px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: var(--terracotta-2); }
+  .cmp tbody tr:last-child .on { border-radius: 0 0 18px 18px; padding-bottom: 24px; }
+  .cmp .off { color: var(--grey); }
+  .cmp thead .off { color: var(--ink); }
+
+  .mark { display: flex; gap: 12px; align-items: flex-start; }
+  .mark svg { flex: none; width: 20px; height: 20px; margin-top: 2px; fill: none; stroke: var(--tan); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .off .mark svg { stroke: #B9B2A6; }
+
+  @media (min-width: 750px) and (max-width: 1099px) {
+    .wrap { padding: 38px 0; }
+    .head { margin-bottom: 24px; }
+    .head .h2 { white-space: nowrap; font-size: 34px; }
+    .lede { flex-basis: 240px; font-size: 15px; }
+    .cmp thead th { padding: 16px 22px 13px; font-size: 22px; }
+    .cmp tbody th { padding: 14px 14px 14px 0; }
+    .cmp td { padding: 14px 22px; font-size: 15px; }
+  }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 42px 0; }
+    .head { display: block; margin-bottom: 22px; }
+    .lede { margin-top: 12px; }
+    .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; width: auto; }
+    .cmp colgroup { display: none; }
+    .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .cmp tbody tr { margin-bottom: 14px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--white); }
+    .cmp tbody tr:last-child { margin-bottom: 0; }
+    .cmp tbody th { padding: 12px 16px 10px; border-top: 0; font-size: 15px; }
+    .cmp td { padding: 13px 16px 14px; font-size: 14.5px; line-height: 1.5; border-top: 0; }
+    .cmp td::before { content: attr(data-col); display: block; margin-bottom: 5px; font-weight: 700; font-size: 13px; }
+    .cmp .on::before { color: var(--tan); }
+    .cmp .off::before { color: var(--ink); }
+    .cmp tbody tr:last-child .on { border-radius: 0; padding-bottom: 14px; }
+    .mark svg { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Comparing approaches</p>
+        <div class="h2">Culture of wellness <em>vs. workplace wellness</em></div>
+      </div>
+      <p class="p2 lede">How a culture of wellness differs from a typical workplace wellness program.</p>
+    </div>
+
+    <table class="cmp" data-reveal>
+      <colgroup><col class="c0"><col><col></colgroup>
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col" class="on">Culture of wellness</th>
+          <th scope="col" class="off">Workplace wellness</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">How it starts</th>
+          <td class="on" data-col="Culture of wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Intentionally built from the inside out and carried out from the top down.</span></td>
+          <td class="off" data-col="Workplace wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>Inadvertently programmed from the outside in and carried out from the bottom up.</span></td>
+        </tr>
+        <tr>
+          <th scope="row">What it focuses on</th>
+          <td class="on" data-col="Culture of wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Slow and steady progress. It celebrates sustained effort and long-term maintenance.</span></td>
+          <td class="off" data-col="Workplace wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>Short-term initiatives, with little thought to long-term sustainability.</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Its purpose</th>
+          <td class="on" data-col="Culture of wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Create a workplace way of life that integrates lifestyle wellness into every aspect of business practice.</span></td>
+          <td class="off" data-col="Workplace wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>Improve modifiable risk through short-term behavior change and improved biometric screenings.</span></td>
+        </tr>
+        <tr>
+          <th scope="row">How success is measured</th>
+          <td class="on" data-col="Culture of wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Return on investment and value of investment data.</span></td>
+          <td class="off" data-col="Workplace wellness"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>Return on investment in health care dollars.</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

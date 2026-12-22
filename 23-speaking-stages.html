@@ -174,7 +174,7 @@
 
 <script>
 /* Per-page sets: ?p=transport (/transportation-health) ?p=about (/about-us)
-   or ?p=mindful (/mindful-eating-freedom).
+   ?p=mindful (/mindful-eating-freedom) or ?p=corporate (/workplace-wellness).
    No ?p = the Speaking list above. Every name also appears in that page's native text. */
 (function () {
   var SETS = {
@@ -197,6 +197,12 @@
       aria: 'What mindful eating coaching with Tanya Fasnacht Jolliffe focuses on',
       items: ['No shame or food rules', 'Mindful habits that fit your real life', 'End emotional eating and food guilt',
               'A balanced relationship with food', 'Compassionate and evidence-based', 'Real change that lasts']
+    },
+    corporate: {
+      label: 'Help your organization',
+      aria: 'What a culture of wellness can do for an organization',
+      items: ['Improve productivity', 'Enhance engagement', 'Build trust and resilience', 'Limit turnover',
+              'Boost morale and loyalty', 'Attract diverse talent', 'Promote creativity and quality', 'Reduce healthcare claims']
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];
