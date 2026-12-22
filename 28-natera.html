@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — NATERA 2026 Panel</title>
+
+<!--
+  NATERA 2026 PANEL — /transportation-health.
+  Decorative: the heading is a styled div, not an <h2>. The event, the
+  date, the three topics and the video link are also in the page's native
+  "Experience" text. Facts and photo from Tanya's email of Dec 17, 2026.
+
+  SIZE: desktop 580 (512 at 1280, 579 at a 980 window) / mobile 760. Paint the Wix section #FCF8ED.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FCF8ED !important; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 60px 0; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .photo {
+    position: relative;
+    margin: 0;
+  }
+  .photo::before {
+    content: '';
+    position: absolute;
+    inset: 14px -14px -14px 14px;
+    border: 1.5px solid var(--tan);
+    border-radius: 18px;
+  }
+  .photo img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 392px;
+    object-fit: cover;
+    object-position: 50% 40%;
+    border-radius: 18px;
+  }
+
+  .eyebrow {
+    color: var(--terracotta);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); margin-top: 12px; }
+
+  .points { list-style: none; margin: 20px 0 26px; padding: 0; display: grid; gap: 11px; }
+  .points li {
+    display: flex;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.45;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .points svg {
+    flex: none;
+    width: 22px; height: 22px;
+    padding: 5px;
+    border-radius: 50%;
+    background: var(--blue-wash);
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 44px 0; }
+    .layout { grid-template-columns: 1fr; gap: 30px; }
+    .photo::before { inset: 10px -8px -10px 10px; }
+    .photo img { height: 204px; border-radius: 14px; }
+    .points { margin: 16px 0 22px; gap: 10px; }
+    .points li { font-size: 15px; }
+    .btn { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell layout">
+    <figure class="photo">
+      <img alt="Tanya Fasnacht Jolliffe with the health and wellness panel at the NATERA conference in Fort Worth, Texas, March 2026"
+           src="assets/natera-2026-group.jpg" width="1200" height="859">
+    </figure>
+    <div>
+      <p class="eyebrow">On stage · March 2026</p>
+      <div class="h2">Strategies that work, <em>from the NATERA panel</em></div>
+      <p class="p2 lede">Tanya joined a panel at the North American Transportation Employee Relations Association conference in Fort Worth, Texas.</p>
+      <ul class="points">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Balancing HR leadership demands</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Implementing wellness programs with measurable ROI</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Integrating mental health and safety in regulated industries</span></li>
+      </ul>
+      <a class="btn btn--primary" href="https://vimeo.com/1158192143/a5e6920cbe" target="_blank" rel="noopener">Watch the Highlight Video</a>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>
