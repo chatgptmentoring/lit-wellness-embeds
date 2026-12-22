@@ -170,7 +170,8 @@
 </div>
 
 <script>
-/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful, ?p=corporate or ?p=excel. */
+/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful, ?p=corporate, ?p=excel
+   or ?p=culture. */
 (function () {
   var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -225,6 +226,16 @@
       primary: ['IGNITE Change', SITE + '/ignitechange'],
       secondary: ['Be Well Culture', SITE + '/culture-of-wellness'],
       links: [['Get the FREE tools', SITE + '/free-resources'], ['About LIT Wellness Solutions', SITE + '/about-us']]
+    },
+    culture: {
+      photo: ['dca1c2_df92abcac882482085068caffd0b69e6~mv2.jpg', 'Tanya Fasnacht Jolliffe, registered dietitian nutritionist and author of The Mindful Me Journey', '28% 30%', '100% 30%'],
+      eyebrow: 'Free 20-minute consultation',
+      h2: 'Let’s build a culture of wellness, <em>together</em>',
+      lede: 'Book your free consultation below. It’s a no-pressure session to ask questions, get expert insights and see what’s possible for your:',
+      offers: ['Life', 'Family', 'Workplace'],
+      primary: ['Lifestyle Wellness Coaching', SITE + '/lifestyle-wellness-coaching'],
+      secondary: ['Workplace Wellness Programs', SITE + '/workplace-wellness'],
+      links: [['Mindful eating programs', SITE + '/mindful-eating-freedom'], ['eLearning programs', SITE + '/elearning']]
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];
@@ -236,7 +247,7 @@
     var img = fig.querySelector('img');
     img.src = 'https://static.wixstatic.com/media/' + s.photo[0] + '/v1/fill/w_1000,h_760,al_c,q_85,enc_auto/' + s.photo[0];
     img.alt = s.photo[1];
-    img.style.objectPosition = s.photo[2];
+    img.style.objectPosition = (window.innerWidth < 750 && s.photo[3]) || s.photo[2]; // [3] = phone crop
   } else {
     fig.parentNode.removeChild(fig);
     layout.classList.add('nophoto');
