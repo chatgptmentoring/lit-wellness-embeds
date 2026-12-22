@@ -170,7 +170,7 @@
 </div>
 
 <script>
-/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful or ?p=corporate. */
+/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful, ?p=corporate or ?p=excel. */
 (function () {
   var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -215,6 +215,16 @@
       primary: ['Workplace Culture Coaching', SITE + '/workplace-culture-coaching'],
       secondary: ['Transportation Health', SITE + '/transportation-health'],
       links: [['See the health statistics', SITE + '/healthstatistics'], ['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio']]
+    },
+    excel: {
+      photo: ['dca1c2_3059918ed16041fb9ff6439804042b5e~mv2.jpg', 'Tanya Fasnacht Jolliffe, registered dietitian nutritionist and speaker', '50% 30%'],
+      eyebrow: 'Let’s connect',
+      h2: 'Ready to IGNITE <em>the change within?</em>',
+      lede: 'We’re always looking for exciting new opportunities with:',
+      offers: ['Individuals', 'Organizations', 'Events and podcasts'],
+      primary: ['IGNITE Change', SITE + '/ignitechange'],
+      secondary: ['Be Well Culture', SITE + '/culture-of-wellness'],
+      links: [['Get the FREE tools', SITE + '/free-resources'], ['About LIT Wellness Solutions', SITE + '/about-us']]
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — How we excel, in numbers</title>
+
+<!--
+  IN NUMBERS — /how-we-excel.
+  Four facts, each linking to the page that backs it up.
+  Decorative: the heading is a styled div, not an <h2>. Every number
+  repeats the page's native text ("How We Excel with Individuals" and
+  "How We Excel with Organizations"). Change both together.
+
+  SIZE: see README. Paint the Wix section any colour; the band is white.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: var(--white) !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 56px 0; }
+
+  .cols { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 64px; align-items: center; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); margin-top: 16px; }
+
+  /* Two by two, divided by hairlines instead of boxed cards. */
+  .facts { display: grid; grid-template-columns: 1fr 1fr; }
+  .fact { display: flex; flex-direction: column; padding: 26px 30px; color: inherit; text-decoration: none; }
+  .fact:nth-child(odd) { border-right: 1px solid var(--border); padding-left: 0; }
+  .fact:nth-child(even) { padding-right: 0; }
+  .fact:nth-child(-n+2) { border-bottom: 1px solid var(--border); padding-top: 0; }
+  .fact:nth-child(n+3) { padding-bottom: 0; }
+  .num { font-family: var(--font-display); font-size: 54px; line-height: 1; letter-spacing: -.01em; color: var(--blue-deep); display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+  .num .to { font-size: 28px; color: var(--terracotta); }
+  .what { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink); }
+  .go { margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: var(--blue); }
+  .go svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s ease; }
+  .fact:hover .go span, .fact:focus-visible .go span { text-decoration: underline; text-underline-offset: 4px; }
+  .fact:hover .go svg { transform: translateX(4px); }
+  .fact:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 6px; }
+
+  @media (min-width: 750px) and (max-width: 1099px) {
+    .cols { gap: 40px; }
+    .fact { padding: 22px 24px; }
+    .num { font-size: 44px; }
+    .num .to { font-size: 24px; }
+  }
+  @media (max-width: 749px) {
+    .wrap { padding: 44px 0; }
+    .cols { grid-template-columns: 1fr; gap: 22px; }
+    .lede { margin-top: 12px; }
+    .facts { grid-template-columns: 1fr; }
+    .fact, .fact:nth-child(odd), .fact:nth-child(even), .fact:nth-child(-n+2), .fact:nth-child(n+3) { padding: 18px 0; border-right: 0; border-bottom: 0; border-top: 1px solid var(--border); }
+    .num { font-size: 42px; }
+    .num .to { font-size: 24px; }
+    .what { margin-top: 8px; font-size: 15px; }
+    .go { margin-top: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .go svg { transition: none; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="cols">
+      <div data-reveal>
+        <p class="eyebrow">In numbers</p>
+        <div class="h2">Change <em>that lasts</em></div>
+        <p class="p2 lede">Every person and company is an experiment of one. These are the experience and results behind the work.</p>
+      </div>
+      <div class="facts" data-reveal>
+        <a class="fact" target="_top" href="https://www.litwellnesssolutions.com/tanya-jolliffe-author-bio">
+          <span class="num">25+</span>
+          <span class="what">years of experience in clinical nutrition, wellness strategy and coaching</span>
+          <span class="go"><span>Read Tanya’s bio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="fact" target="_blank" rel="noopener" href="https://provider.faynutrition.com/book/tanya-jolliffe/ddfa1a">
+          <span class="num">500+</span>
+          <span class="what">client reviews on Tanya’s Fay profile</span>
+          <span class="go"><span>Read the reviews</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="fact" target="_top" href="https://www.litwellnesssolutions.com/insurance-coverage">
+          <span class="num">18</span>
+          <span class="what">states with insurance-covered nutrition counseling</span>
+          <span class="go"><span>Check your insurance</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="fact" target="_top" href="https://www.litwellnesssolutions.com/transportation-health">
+          <span class="num">43%<span class="to" aria-label="to">→</span>74%</span>
+          <span class="what">retention during Tanya’s work with Koch Companies</span>
+          <span class="go"><span>See the case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

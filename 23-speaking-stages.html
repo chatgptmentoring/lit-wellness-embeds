@@ -174,7 +174,7 @@
 
 <script>
 /* Per-page sets: ?p=transport (/transportation-health) ?p=about (/about-us)
-   ?p=mindful (/mindful-eating-freedom) or ?p=corporate (/workplace-wellness).
+   ?p=mindful (/mindful-eating-freedom) ?p=corporate (/workplace-wellness) or ?p=excel (/how-we-excel).
    No ?p = the Speaking list above. Every name also appears in that page's native text. */
 (function () {
   var SETS = {
@@ -203,6 +203,12 @@
       aria: 'What a culture of wellness can do for an organization',
       items: ['Improve productivity', 'Enhance engagement', 'Build trust and resilience', 'Limit turnover',
               'Boost morale and loyalty', 'Attract diverse talent', 'Promote creativity and quality', 'Reduce healthcare claims']
+    },
+    excel: {
+      label: 'What we focus on',
+      aria: 'What LIT Wellness Solutions focuses on',
+      items: ['Nutrition', 'Fitness', 'Stress management', 'Hydration', 'Quality sleep',
+              'Mindful eating', 'Lifestyle as medicine', 'Wellness culture']
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];
