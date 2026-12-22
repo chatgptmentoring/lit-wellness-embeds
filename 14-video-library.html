@@ -8,7 +8,8 @@
 <title>LIT Wellness — Video Library</title>
 
 <!--
-  THE FULL SPEAKING & MEDIA LIBRARY — all 36 talks from links.txt and the old /transportation-health page.
+  THE FULL SPEAKING & MEDIA LIBRARY — all 38 talks from links.txt and the old /transportation-health and
+  /mindful-eating-freedom pages.
   Every video ID was checked against YouTube oEmbed: all public, all
   embeddable. Channel names are the real uploaders.
 
@@ -16,7 +17,7 @@
   - One player. It shows a still poster until someone presses play, so the
     page loads 1 image + small thumbnails, never 32 YouTube players.
   - Clicking a talk in the playlist plays it right here (youtube-nocookie).
-  - Category tabs + search across all 36. Prev / next buttons.
+  - Category tabs + search across all 38. Prev / next buttons.
 
   URL OPTIONS (combine with &)
     ?cat=driver    open on one category: driver | eating | culture |
@@ -381,7 +382,7 @@
 
   /* =================== Mobile (<750px) ===================
      Wix Classic mobile: 320px page. Stacks, player keeps true 16:9, and
-     the playlist is a fixed-height scroller so 36 talks never make the
+     the playlist is a fixed-height scroller so 38 talks never make the
      section long. Not height-locked; shared/fit.js fits it to the box. */
   @media (max-width: 749.98px) {
     .lib { padding: 28px 0 24px; min-height: 0; }
@@ -496,7 +497,9 @@
     ['XtZfPaQLMDw', 'Hauling Toward Health: Wellness on the Road and Beyond', 'Women In Trucking Association', 'driver'],
     ['2X20F3FShEM', 'Driver Focused Workplace Culture', 'LIT Wellness Solutions', 'driver'],
     ['Ba6DDIMstpk', 'Well Driver Recertification Readiness for Company Leaders', 'LIT Wellness Solutions', 'driver'],
-    ['gz9lhMQmarc', 'Why Counting Calories Is the Wrong Way to Manage Your Weight', 'Holistic Health', 'eating'],
+    ['trp-YZ25lmU', 'What Is Mindful Eating?', 'LIT Wellness Solutions', 'eating'],
+    ['1mEEEl_y_0I', 'Mindful Eating', 'LIT Wellness Solutions', 'eating'],
+    ['XFaGv_-kXPI', 'Nutrition Teaching', 'LIT Wellness Solutions', 'eating'],
     ['x2wdNmGS4Vc', 'Breaking Diet Culture to Create a Culture of Wellness', 'Gez Perez Thrive', 'culture'],
     ['FSKtF2QVSWg', 'The Healing Place Podcast: It Isn’t Just About the Food', 'Teri Wellbrock', 'podcast'],
     ['fqls0O_pYsM', 'What the Health? Proactive Steps Toward Driver Health & Wellness', '2023 Accelerate! Conference · Women In Trucking', 'driver'],
@@ -689,6 +692,12 @@
   renderList();
   var start = TALKS.filter(function (t) { return t.id === params.get('v'); })[0] || visible()[0] || TALKS[0];
   select(start, false);
+
+  // Phones: when a page opens on one category, bring its tab into view.
+  if (state.cat !== 'all') {
+    var bar = $('tabs'), on = bar.querySelector('[aria-pressed="true"]');
+    if (on) bar.scrollLeft = on.offsetLeft - bar.offsetLeft - 12;
+  }
 })();
 </script>
 <script src="shared/fit.js"></script>
