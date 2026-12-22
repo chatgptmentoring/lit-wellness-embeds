@@ -170,7 +170,7 @@
 </div>
 
 <script>
-/* Per-page sets: ?p=transport (no photo, centred) or ?p=about. */
+/* Per-page sets: ?p=transport (no photo, centred), ?p=about or ?p=mindful. */
 (function () {
   var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -195,6 +195,16 @@
       primary: ['Book Free Consultation', SITE + '/contact'],
       secondary: ['Capability Statement (PDF)', SITE + '/_files/ugd/dca1c2_2fded16658be49b78fb55d8e2bf6f3ce.pdf'],
       links: [['Meet our founder', SITE + '/founder-tanya-jolliffe-dietitian-nutritionist'], ['See all awards', SITE + '/press-awards']]
+    },
+    mindful: {
+      photo: ['dca1c2_391a5b36eec24fa09472d238489c9720~mv2.jpg', 'Tanya Fasnacht Jolliffe holding her book The Mindful Me Journey', '50% 50%'],
+      eyebrow: 'Free 20-minute consultation',
+      h2: 'Your next step toward <em>food freedom</em>',
+      lede: 'Start with a free consultation below and discover how mindful eating can help you feel better, lose weight and finally enjoy food without guilt.',
+      offers: ['One-on-one with a registered dietitian', 'Insurance accepted', 'Online or in West Chester, Ohio'],
+      primary: ['Check Your Insurance', 'https://provider.faynutrition.com/book/tanya-jolliffe/ddfa1a'],
+      secondary: ['How Insurance Works', SITE + '/insurance-coverage'],
+      links: [['The Mindful Me Journey', SITE + '/the-mindful-me-journey'], ['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio']]
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];

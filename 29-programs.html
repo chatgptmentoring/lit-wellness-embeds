@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Mindful Eating Programs</title>
+
+<!--
+  PROGRAM       <a class="prog" href="https://www.litwellnesssolutions.com/mindful-coaching-program" data-reveal>
+        <div class="time"><b>5</b><span>weeks</span></div>
+        <div class="name">The Mindful Me Coaching Program</div>
+        <div class="note">A one-hour consultation and four one-on-one sessions to see what you do with food, and why.</div>
+        <span class="more">See the program <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog dark" href="https://www.litwellnesssolutions.com/coaching-intensive" data-reveal>
+        <div class="time"><b>4</b><span>months</span></div>
+        <div class="name">Mindfully Free Coaching Intensive</div>
+        <div class="note">Everything in the five-week program, plus body image mentoring and more one-on-one sessions.</div>
+        <span class="more">See the intensive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog" href="https://www.litwellnesssolutions.com/individualcoaching" data-reveal>
+        <div class="time"><b>1–90</b><span>days</span></div>
+        <div class="name">Other coaching options</div>
+        <div class="note">Start with a single session, or work together for 30 or 90 days.</div>
+        <span class="more">See the packages <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog" href="https://www.litwellnesssolutions.com/ewo-one-on-one" data-reveal>
+        <div class="time"><b>10</b><span>weeks</span></div>
+        <div class="name">Eyes Wide Open One-On-One</div>
+        <div class="note">A Christ-centered healing program, completed with weekly one-on-one coaching.</div>
+        <span class="more">Learn more <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a> — /mindful-eating-freedom.
+  Four ways to work with Tanya, each linking to its program page.
+  Decorative: the heading is a styled div, not an <h2>. The page's native
+  "Mindful Eating and Weight Loss Programs" text names, describes and
+  links every program; these cards only repeat it.
+
+  SIZE: see README. Paint the Wix section #FCF8ED.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FCF8ED !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 56px 0; }
+
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); max-width: 380px; }
+
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .prog {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 318px;
+    padding: 26px 22px 22px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: inherit;
+    text-decoration: none;
+    overflow: hidden;
+    transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+  }
+  .prog::after {
+    content: '';
+    position: absolute;
+    left: 24px; right: 24px; top: 0;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--terracotta-2);
+    opacity: .85;
+  }
+  .prog:hover { border-color: var(--tan); box-shadow: var(--shadow-sm); transform: translateY(-4px); }
+  .prog:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+  .time { font-family: var(--font-display); color: var(--blue-deep); display: flex; align-items: baseline; gap: 8px; white-space: nowrap; line-height: 1; }
+  .time b { font-weight: 400; font-size: clamp(38px, 4vw, 50px); }
+  .time span { font-size: 20px; color: var(--grey); }
+  .name { margin-top: 18px; font-weight: 700; font-size: 17px; line-height: 1.35; color: var(--ink); }
+  .note { margin-top: 8px; color: var(--grey); font-size: 14.5px; line-height: 1.55; }
+  .more { margin-top: auto; padding-top: 18px; display: inline-flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14.5px; color: var(--terracotta); }
+  .more svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+  .prog:hover .more svg { transform: translateX(4px); }
+
+  .prog.dark { background: var(--blue-deep); border-color: var(--blue-deep); }
+  .prog.dark::after { background: var(--tan); }
+  .prog.dark .time, .prog.dark .name { color: var(--white); }
+  .prog.dark .time span, .prog.dark .more { color: var(--tan); }
+  .prog.dark .note { color: rgba(255,255,255,.8); }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 44px 0; }
+    .head { display: block; margin-bottom: 24px; }
+    .lede { margin-top: 12px; }
+    .grid { grid-template-columns: 1fr; gap: 12px; }
+    .prog { min-height: 0; padding: 20px 18px 16px; }
+    .time b { font-size: 34px; }
+    .time span { font-size: 17px; }
+    .name { margin-top: 10px; font-size: 16px; }
+    .note { margin-top: 4px; font-size: 14px; }
+    .more { padding-top: 12px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Ways to work together</p>
+        <div class="h2">Find the program that <em>fits you</em></div>
+      </div>
+      <p class="p2 lede">Every program is one-on-one, with no shame and no food rules. Not sure? A free 20-minute call will help you choose.</p>
+    </div>
+
+    <div class="grid">
+      <a class="prog" href="https://www.litwellnesssolutions.com/mindful-coaching-program" data-reveal>
+        <div class="time"><b>5</b><span>weeks</span></div>
+        <div class="name">The Mindful Me Coaching Program</div>
+        <div class="note">A one-hour consultation and four one-on-one sessions to see what you do with food, and why.</div>
+        <span class="more">See the program <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog dark" href="https://www.litwellnesssolutions.com/coaching-intensive" data-reveal>
+        <div class="time"><b>4</b><span>months</span></div>
+        <div class="name">Mindfully Free Coaching Intensive</div>
+        <div class="note">Everything in the five-week program, plus body image mentoring and more one-on-one sessions.</div>
+        <span class="more">See the intensive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog" href="https://www.litwellnesssolutions.com/individualcoaching" data-reveal>
+        <div class="time"><b>1–90</b><span>days</span></div>
+        <div class="name">Other coaching options</div>
+        <div class="note">Start with a single session, or work together for 30 or 90 days.</div>
+        <span class="more">See the packages <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prog" href="https://www.litwellnesssolutions.com/ewo-one-on-one" data-reveal>
+        <div class="time"><b>10</b><span>weeks</span></div>
+        <div class="name">Eyes Wide Open One-On-One</div>
+        <div class="note">A Christ-centered healing program, completed with weekly one-on-one coaching.</div>
+        <span class="more">Learn more <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

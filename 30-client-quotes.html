@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — What Clients Say</title>
+
+<!--
+  WHAT CLIENTS SAY — /mindful-eating-freedom.
+  The client quotes from the old page, word for word. The old page gives
+  no names, so none are shown here. The heading is one of the quotes, and
+  the large quote was inside a picture.
+  Decorative: the heading is a styled div, not an <h2>.
+  Desktop: one large quote and six cards. Phones: a swipe rail.
+
+  SIZE: see README. Paint the Wix section #FFFFFF.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: var(--white) !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 64px 0; }
+
+  .head { margin-bottom: 32px; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+
+  .grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; grid-template-rows: repeat(3, auto); gap: 16px; }
+  .q {
+    margin: 0;
+    border-radius: 18px;
+    padding: 24px 24px 22px;
+    background: var(--sand);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .q blockquote { margin: 0; font-family: var(--font-display); font-size: 17.5px; line-height: 1.5; color: var(--ink); }
+  .q.short blockquote { font-size: 22px; line-height: 1.35; color: var(--blue); font-style: italic; }
+  .q.lead {
+    grid-row: 1 / 4;
+    background: var(--blue-deep);
+    border-color: var(--blue-deep);
+    padding: 40px 34px 34px;
+    position: relative;
+  }
+  .q.lead::before { content: '\201C'; font-family: var(--font-display); font-size: 110px; line-height: .8; height: 56px; color: var(--terracotta-2); }
+  .q.lead blockquote { color: var(--white); font-size: 21px; line-height: 1.55; }
+  .q.lead figcaption { margin-top: 20px; font-size: 14px; color: var(--tan); font-weight: 600; }
+
+  .nav { display: none; }
+
+  @media (min-width: 750px) and (max-width: 1100px) {
+    .grid { gap: 14px; }
+    .q { padding: 20px 20px 18px; }
+    .q blockquote { font-size: 16px; line-height: 1.45; }
+    .q.lead { padding: 32px 26px 28px; }
+    .q.lead blockquote { font-size: 18.5px; }
+  }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 48px 0; }
+    .head { margin-bottom: 22px; }
+    .grid {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      margin: 0 -4px;
+      padding: 0 4px;
+    }
+    .grid::-webkit-scrollbar { display: none; }
+    .q { flex: 0 0 88%; scroll-snap-align: center; padding: 24px 20px; }
+    .q blockquote { font-size: 18px; }
+    .q.short blockquote { font-size: 24px; }
+    .q.lead { padding: 28px 20px 24px; }
+    .q.lead::before { font-size: 84px; height: 42px; }
+    .q.lead blockquote { font-size: 17px; line-height: 1.5; }
+    .nav { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; }
+    .dots { display: flex; gap: 6px; }
+    .dots i { width: 8px; height: 8px; border-radius: 999px; background: var(--tan); transition: width .3s var(--ease), background-color .3s var(--ease); }
+    .dots i.on { width: 22px; background: var(--blue); }
+    .arrows { display: flex; gap: 8px; }
+    .arrow { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--blue); background: transparent; color: var(--blue); cursor: pointer; }
+    .arrow.next { background: var(--blue); color: var(--white); }
+    .arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <p class="eyebrow">What clients say</p>
+      <div class="h2">“This program is <em>something special.</em>”</div>
+    </div>
+
+    <div class="grid" tabindex="0" role="region" aria-label="Client quotes">
+      <figure class="q lead"><blockquote>After 3 weeks of working with Tanya I am already seeing big improvements in my relationship with food and exercise. We have looked into so many things I would have never expected to have a correlation to my relationship with food. Things like body type, personality type, and emotional triggers. She is so knowledgeable while also caring about you as a person! I highly recommend!</blockquote><figcaption>Tanya’s client</figcaption></figure>
+      <figure class="q"><blockquote>“This process helped me see rational versus irrational thoughts and learn how to not be consumed by food.”</blockquote></figure>
+      <figure class="q"><blockquote>“The program increased my desire to eat and enjoy nutrient-rich foods.”</blockquote></figure>
+      <figure class="q"><blockquote>“The coaching tools were eye-opening and helped me see my values, personality, and well being more clearly and how they were impacting my food and activity behaviors.”</blockquote></figure>
+      <figure class="q"><blockquote>“This program was money well spent providing great value for what I received. It is a very intentional program that helped me reflect on my choices and how they were impacting me mentally and physically.”</blockquote></figure>
+      <figure class="q"><blockquote>“I have been able to see my obsession and the way I use food and activity as a coping mechanism much more clearly. The process is helping me recognize triggers and change my mindset.”</blockquote></figure>
+      <figure class="q short"><blockquote>“I have developed a whole new vantage point.”</blockquote></figure>
+    </div>
+    <div class="nav">
+      <div class="dots" aria-hidden="true"></div>
+      <div class="arrows">
+        <button class="arrow prev" type="button" aria-label="Previous quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="arrow next" type="button" aria-label="Next quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Phones only: dots and arrows for the swipe rail. */
+(function () {
+  var rail = document.querySelector('.grid'), qs = rail.children, dots = document.querySelector('.dots');
+  for (var i = 0; i < qs.length; i++) dots.appendChild(document.createElement('i'));
+  function cur() {
+    var mid = rail.scrollLeft + rail.clientWidth / 2, best = 0, d = 1e9;
+    for (var i = 0; i < qs.length; i++) { var m = Math.abs(qs[i].offsetLeft - rail.offsetLeft + qs[i].offsetWidth / 2 - mid); if (m < d) { d = m; best = i; } }
+    return best;
+  }
+  function paint() { var c = cur(); for (var i = 0; i < qs.length; i++) dots.children[i].classList.toggle('on', i === c); }
+  function go(i) {
+    i = (i + qs.length) % qs.length;
+    rail.scrollTo({ left: qs[i].offsetLeft - rail.offsetLeft - (rail.clientWidth - qs[i].offsetWidth) / 2, behavior: 'smooth' });
+  }
+  document.querySelector('.prev').addEventListener('click', function () { go(cur() - 1); });
+  document.querySelector('.next').addEventListener('click', function () { go(cur() + 1); });
+  rail.addEventListener('scroll', function () { requestAnimationFrame(paint); }, { passive: true });
+  paint();
+})();
+</script>
+<script src="shared/embed.js"></script>
+</body>
+</html>

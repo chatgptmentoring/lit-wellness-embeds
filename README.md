@@ -128,6 +128,8 @@ touching.
 | 26 | `26-speaking-book.html` | 663 desktop / ~1040 mobile | /speaking — closing "Bring Tanya to your next event or podcast" band. Section colour #355D80. `?p=transport` = no photo, centred fleet CTA (540 desktop / 670 mobile); `?p=about` = Health 2.0 photo, consultation + capability statement (690 desktop / 960 mobile) |
 | 27 | `27-results.html` | 600 desktop / ~1040 mobile | /transportation-health — "Proven results" stat cards (Koch Companies results, 25% of turnover tied to health). Section colour #FFFFFF |
 | 28 | `28-natera.html` | 580 desktop / 760 mobile | /transportation-health — NATERA 2026 panel: group photo, the three topics, highlight video button (Vimeo). Section colour #FCF8ED |
+| 29 | `29-programs.html` | 555 desktop / 1190 mobile | /mindful-eating-freedom — four program cards, each linking to its program page. Section colour #FCF8ED |
+| 30 | `30-client-quotes.html` | 815 desktop / 810 mobile (swipe rail) | /mindful-eating-freedom — the client quotes from the old page, no names given. Section colour #FFFFFF. The page also uses `23?p=mindful` (64 / 84) and `26?p=mindful` (640 / 970) |
 
 ### 16 — who we are video
 
