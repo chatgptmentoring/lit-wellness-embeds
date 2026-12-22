@@ -13,9 +13,12 @@
   Recordings" text already says. Photos are from Tanya's Wix Media
   Manager (the old /speaking slider) and are used only here.
 
-  LAYOUT: desktop two wide photos over three. Phones: a swipe rail with
-  dots and arrows (shared/rail-nav.js), so the height stays fixed.
-  SIZE: desktop 760 / mobile 470. Paint the Wix section #FFFFFF.
+  The NATERA photo and the IFAH panel promo came from Tanya by email
+  (Dec 17, 2026) and live in assets/.
+
+  LAYOUT: desktop two wide photos, three, then two wide. Phones: a swipe
+  rail with dots and arrows (shared/rail-nav.js), so the height stays fixed.
+  SIZE: desktop 1074 / mobile 561. Paint the Wix section #FFFFFF.
 -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +56,7 @@
   .grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: 300px 210px;
+    grid-template-rows: 300px 210px 300px;
     gap: 12px;
   }
   .tile {
@@ -72,6 +75,9 @@
     transition: transform .8s var(--ease);
   }
   .tile:hover img { transform: scale(1.04); }
+  .tile.promo { background: linear-gradient(to right, #071634, #0d0e10 60%); }
+  .tile.promo img { object-fit: contain; }
+  .tile.promo:hover img { transform: none; }
   .tile figcaption {
     position: absolute;
     left: 0; right: 0; bottom: 0;
@@ -124,9 +130,9 @@
         <figcaption><b>Health 2.0 Conference</b><span>Panel moderator · Las Vegas, 2023</span></figcaption>
       </figure>
       <figure class="tile wide">
-        <img alt="Tanya Fasnacht Jolliffe on a Women In Trucking panel in 2023"
-             src="https://static.wixstatic.com/media/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg/v1/fill/w_1000,h_640,al_c,q_85,enc_auto/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg">
-        <figcaption><b>Women In Trucking panel</b><span>Driver health and wellness · 2023</span></figcaption>
+        <img alt="Tanya Fasnacht Jolliffe on the health and wellness panel at the NATERA conference in Fort Worth, March 2026"
+             src="assets/natera-2026-panel.jpg" width="1200" height="640">
+        <figcaption><b>NATERA Conference</b><span>Panelist · Fort Worth, March 2026</span></figcaption>
       </figure>
       <figure class="tile">
         <img alt="Tanya Fasnacht Jolliffe presenting at the WorkForce Builders Conference"
@@ -144,6 +150,15 @@
         <img alt="Tanya Fasnacht Jolliffe moderating a panel at the Women In Trucking Accelerate! Conference and Expo 2022"
              src="https://static.wixstatic.com/media/dca1c2_f794afa13ece45ab9efe1c31d6f8b238~mv2.jpeg/v1/fill/w_700,h_480,al_c,q_85,enc_auto/dca1c2_f794afa13ece45ab9efe1c31d6f8b238~mv2.jpeg">
         <figcaption><b>Accelerate! Conference &amp; Expo</b><span>Women In Trucking · Dallas, 2022</span></figcaption>
+      </figure>
+      <figure class="tile wide">
+        <img alt="Tanya Fasnacht Jolliffe on a Women In Trucking panel in 2023"
+             src="https://static.wixstatic.com/media/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg/v1/fill/w_1000,h_640,al_c,q_85,enc_auto/dca1c2_85caa15d293e4cbf91564a477efc2eda~mv2.jpg">
+        <figcaption><b>Women In Trucking panel</b><span>Driver health and wellness · 2023</span></figcaption>
+      </figure>
+      <figure class="tile wide promo">
+        <img alt="IFAH panel discussion, Mental Health after Covid 19, MGM Grand, Las Vegas, June 2021. Tanya Jolliffe is one of the five panelists"
+             src="assets/ifah-2021-panel-promo.jpg" width="1200" height="628">
       </figure>
     </div>
   </div>
