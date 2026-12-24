@@ -133,7 +133,7 @@ touching.
 | 31 | `31-culture-compare.html` | 650 desktop / 1370 mobile | /workplace-wellness — "Culture of wellness vs. workplace wellness" comparison, in the wording of the old infographic. Section colour #FCF8ED. The page also uses `23?p=corporate` (64 / 84), `25?p=corporate` (700 / 845), `26?p=corporate` (640 / 950) and `14?band=flat&cat=culture` |
 | 32 | `32-in-numbers.html` | 500 desktop / 910 mobile | /how-we-excel — four facts (25+ years, 500+ reviews, 18 states, Koch retention), each linking to its page. The band paints itself white. The page also uses `23?p=excel` (64 / 84), `25?p=excel` (730 / 845), `26?p=excel` (640 / 890) and `14?band=flat` (all talks) |
 | 33 | `33-values.html` | 540 desktop / 720 mobile | /culture-of-wellness — eight of the seventeen "X in place of Y" values; all seventeen are native text. The band paints itself white. The page also uses `23?p=culture` (64 / 84), `25?p=culture` (700 / 845), `26?p=culture` (640 / 940) and `14?band=flat&cat=culture` |
-| 34 | `34-tip-sheets.html` | 680 desktop / 930 mobile | /free-resources — the three one-page PDF tip sheets, each card opens its PDF. Section colour #FCF8ED. The page also uses `23?p=free` (64 / 84), `26?p=free` (no photo, 540 / 710) and `14?band=flat` (all talks) |
+| 34 | `34-tip-sheets.html` | 620 desktop / 830 mobile | /free-resources — the three one-page PDF tip sheets, each card opens its PDF. The band paints itself white. The page also uses `23?p=free` (64 / 84), `26?p=free` (no photo, 540 / 710) and `14?band=flat` (all talks) |
 
 ### 16 — who we are video
 

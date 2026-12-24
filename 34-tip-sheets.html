@@ -12,7 +12,7 @@
   Decorative: the heading is a styled div, not an <h2>. The page's native
   "Free Tip Sheets to Download" text names, describes and links all three.
 
-  SIZE: see README. Paint the Wix section #FCF8ED.
+  SIZE: see README. The band paints itself white, for a white Wix section.
 -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,11 +22,11 @@
 <link rel="stylesheet" href="shared/tokens.css">
 <link rel="stylesheet" href="shared/base.css">
 <style>
-  html { background: #FCF8ED !important; }
+  html { background: #FFFFFF !important; }
   html, body { min-height: 100%; }
   body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
   body > .wrap { width: 100%; }
-  .wrap { padding: 56px 0; }
+  .wrap { padding: 20px 0; }
 
   .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
   .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
@@ -76,7 +76,7 @@
   .sheet:hover .more svg { transform: translateY(2px); }
 
   @media (max-width: 749px) {
-    .wrap { padding: 44px 0; }
+    .wrap { padding: 12px 0; }
     .head { display: block; margin-bottom: 24px; }
     .lede { margin-top: 12px; }
     .grid { grid-template-columns: 1fr; gap: 12px; }
