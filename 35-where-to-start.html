@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Where to Start</title>
+
+<!--
+  WHERE TO START — /founder-tanya-jolliffe-dietitian-nutritionist (Work with Tanya).
+  Six "I want..." tiles that lead to the right service page.
+  Decorative: the heading is a styled div, not an <h2>. The page's native
+  "Ways to Work with Tanya" text describes and links the same services.
+
+  SIZE: see README. The band paints itself white.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FFFFFF !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 20px 0; }
+
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 32px; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); max-width: 340px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .path {
+    display: flex;
+    flex-direction: column;
+    min-height: 196px;
+    padding: 24px 24px 20px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+  }
+  .path:hover { border-color: var(--tan); box-shadow: var(--shadow-sm); transform: translateY(-4px); }
+  .path:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+  .path.deep { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--white); }
+
+  .say { font-family: var(--font-display); font-size: 24px; line-height: 1.24; color: var(--ink); }
+  .deep .say { color: var(--white); }
+  .note { margin-top: 8px; color: var(--grey); font-size: 15px; line-height: 1.5; }
+  .deep .note { color: #D5DEE6; }
+  .more { margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14.5px; color: var(--terracotta); }
+  .deep .more { color: var(--tan); }
+  .more svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+  .path:hover .more svg { transform: translateX(3px); }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 12px 0; }
+    .head { display: block; margin-bottom: 20px; }
+    .lede { margin-top: 10px; }
+    .grid { grid-template-columns: 1fr; gap: 10px; }
+    .path { min-height: 0; padding: 16px 18px 14px; border-radius: 14px; }
+    .say { font-size: 20px; }
+    .note { display: none; }
+    .more { padding-top: 8px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Work with Tanya</p>
+        <div class="h2">Where would you <em>like to start?</em></div>
+      </div>
+      <p class="p2 lede">Pick what fits you best. Each one takes you straight to the right page.</p>
+    </div>
+
+    <div class="grid">
+      <a class="path deep" target="_top" href="https://www.litwellnesssolutions.com/insurance-coverage" data-reveal>
+        <div class="say">I want one-on-one nutrition support</div>
+        <div class="note">Meet online or in person. Many insurance plans cover it.</div>
+        <span class="more">Check your insurance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="path" target="_top" href="https://www.litwellnesssolutions.com/mindful-eating-freedom" data-reveal>
+        <div class="say">I want to stop dieting and emotional eating</div>
+        <div class="note">Coaching for a calmer relationship with food.</div>
+        <span class="more">Mindful eating programs <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="path" target="_top" href="https://www.litwellnesssolutions.com/elearning" data-reveal>
+        <div class="say">I want to learn at my own pace</div>
+        <div class="note">Programs you can follow from any device.</div>
+        <span class="more">eLearning programs <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="path" target="_top" href="https://www.litwellnesssolutions.com/workplace-wellness" data-reveal>
+        <div class="say">I want a healthier workplace</div>
+        <div class="note">A wellness culture your team can feel.</div>
+        <span class="more">Workplace wellness <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="path" target="_top" href="https://www.litwellnesssolutions.com/transportation-health" data-reveal>
+        <div class="say">I want healthier, safer drivers</div>
+        <div class="note">Wellness built for life on the road.</div>
+        <span class="more">Transportation health <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="path" target="_top" href="https://www.litwellnesssolutions.com/speaking" data-reveal>
+        <div class="say">I want a speaker for my event</div>
+        <div class="note">Keynotes, panels, workshops and podcasts.</div>
+        <span class="more">Book Tanya to speak <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>

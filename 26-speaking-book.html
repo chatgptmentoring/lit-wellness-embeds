@@ -170,8 +170,8 @@
 </div>
 
 <script>
-/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful, ?p=corporate, ?p=excel
-   or ?p=culture. */
+/* Per-page sets: ?p=transport (no photo, centred), ?p=about, ?p=mindful, ?p=corporate, ?p=excel,
+   ?p=culture, ?p=free or ?p=work. */
 (function () {
   var ARROW = ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -246,6 +246,16 @@
       primary: ['Book Free Consultation', SITE + '/contact'],
       secondary: ['The Mindful Me Journey', SITE + '/the-mindful-me-journey'],
       links: [['eLearning programs', SITE + '/elearning'], ['Read the blog', SITE + '/blog']]
+    },
+    work: {
+      photo: null,
+      eyebrow: 'Free 20-minute consultation',
+      h2: 'Start your journey <em>with Tanya today</em>',
+      lede: 'Book a free, no-pressure consultation with Tanya. Tell her what you’re looking for, and find the best way to work together:',
+      offers: ['For you', 'For your team or fleet', 'For your event'],
+      primary: ['Book Free Consultation', SITE + '/contact'],
+      secondary: ['Check Your Insurance', SITE + '/insurance-coverage'],
+      links: [['Read Tanya’s full bio', SITE + '/tanya-jolliffe-author-bio'], ['See all awards', SITE + '/press-awards']]
     }
   };
   var s = SETS[new URLSearchParams(location.search).get('p')];
