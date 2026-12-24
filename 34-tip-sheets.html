@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Free Tip Sheets</title>
+
+<!--
+  TIP SHEET CARDS — /free-resources.
+  The three one-page PDFs, each shown as a sheet you can pick up.
+  Decorative: the heading is a styled div, not an <h2>. The page's native
+  "Free Tip Sheets to Download" text names, describes and links all three.
+
+  SIZE: see README. Paint the Wix section #FCF8ED.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FCF8ED !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 56px 0; }
+
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
+  .eyebrow { color: var(--terracotta); display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .eyebrow::before { content: ''; width: 26px; height: 1.5px; background: var(--terracotta-2); }
+  .h2 em { font-style: italic; color: var(--blue); }
+  .lede { color: var(--grey); max-width: 380px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .sheet {
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: inherit;
+    text-decoration: none;
+    overflow: hidden;
+    transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+  }
+  .sheet:hover { border-color: var(--tan); box-shadow: var(--shadow-sm); transform: translateY(-4px); }
+  .sheet:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+
+  /* The sheet of paper, standing in a coloured tray */
+  .tray { position: relative; height: 250px; overflow: hidden; background: var(--blue-wash); }
+  .tray.warm { background: #EFE4D6; }
+  .tray.deep { background: var(--blue-deep); }
+  .paper {
+    position: absolute;
+    left: 50%; top: 30px;
+    width: 188px; height: 330px;
+    margin-left: -94px;
+    border-radius: 6px 6px 0 0;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 18px 34px -16px rgba(26, 26, 26, .5);
+    transition: transform .35s var(--ease);
+  }
+  .paper img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+  .sheet:hover .paper { transform: translateY(-8px); }
+
+  .body { display: flex; flex-direction: column; flex: 1; padding: 22px 22px 20px; }
+  .name { font-family: var(--font-display); font-size: 23px; line-height: 1.25; color: var(--ink); }
+  .note { margin-top: 8px; color: var(--grey); font-size: 15px; line-height: 1.55; }
+  .more { margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14.5px; color: var(--terracotta); }
+  .more i { font-style: normal; }
+  .more svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+  .sheet:hover .more svg { transform: translateY(2px); }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 44px 0; }
+    .head { display: block; margin-bottom: 24px; }
+    .lede { margin-top: 12px; }
+    .grid { grid-template-columns: 1fr; gap: 12px; }
+    .sheet { flex-direction: row; min-height: 158px; }
+    .tray { flex: 0 0 106px; height: auto; }
+    .paper { top: 18px; bottom: 0; width: 82px; height: auto; margin-left: -41px; border-radius: 4px 4px 0 0; }
+    .body { padding: 16px 16px 14px; min-width: 0; }
+    .name { font-size: 19px; }
+    .note { margin-top: 4px; font-size: 14px; line-height: 1.45; }
+    .more { padding-top: 10px; font-size: 14px; white-space: nowrap; }
+    .more i { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Free tip sheets</p>
+        <div class="h2">Download, print <em>and share</em></div>
+      </div>
+      <p class="p2 lede">One page each. Keep them on the fridge, in the break room or in the cab.</p>
+    </div>
+
+    <div class="grid">
+      <a class="sheet" target="_blank" rel="noopener" href="https://www.litwellnesssolutions.com/_files/ugd/a69819_17a97da015194c3bbce16621ecd4a627.pdf" data-reveal>
+        <div class="tray"><div class="paper"><img src="https://static.wixstatic.com/media/a69819_22ac164672934b7788b27192e4a85140~mv2.png/v1/fill/w_376,h_660,al_t,q_85,enc_auto/emotions.png" alt="" loading="lazy" width="376" height="660"></div></div>
+        <div class="body">
+          <div class="name">Understanding Your Emotions and Feelings</div>
+          <div class="note">Anger, sadness, joy, love and fear, and how each one can show up.</div>
+          <span class="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> <span>Download <i>the </i>PDF</span></span>
+        </div>
+      </a>
+      <a class="sheet" target="_blank" rel="noopener" href="https://www.litwellnesssolutions.com/_files/ugd/a69819_8a88004809f341eaa4d9ebbd7638492c.pdf" data-reveal>
+        <div class="tray warm"><div class="paper"><img src="https://static.wixstatic.com/media/a69819_9b4020761e96405fab7efc0aa9f41d83~mv2.png/v1/fill/w_376,h_660,al_t,q_85,enc_auto/immunity.png" alt="" loading="lazy" width="376" height="660"></div></div>
+        <div class="body">
+          <div class="name">Boost Your Immunity</div>
+          <div class="note">Antioxidants, vitamin D and zinc, and why sleep matters.</div>
+          <span class="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> <span>Download <i>the </i>PDF</span></span>
+        </div>
+      </a>
+      <a class="sheet" target="_blank" rel="noopener" href="https://www.litwellnesssolutions.com/_files/ugd/a69819_dc8e6d642f614aa686a06494aa242474.pdf" data-reveal>
+        <div class="tray deep"><div class="paper"><img src="https://static.wixstatic.com/media/a69819_04f7bc30bcc04040b7ec726b9649fc80~mv2.png/v1/fill/w_376,h_660,al_t,q_85,enc_auto/heart.png" alt="" loading="lazy" width="376" height="660"></div></div>
+        <div class="body">
+          <div class="name">Keep Your Heart Healthy</div>
+          <div class="note">Eight everyday habits, from moving more to managing stress.</div>
+          <span class="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> <span>Download <i>the </i>PDF</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="shared/embed.js"></script>
+</body>
+</html>
