@@ -31,7 +31,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 
 <link rel="stylesheet" href="shared/tokens.css">
 <link rel="stylesheet" href="shared/base.css">
@@ -98,6 +98,12 @@
 
   .rail-nav { display: none; }
 
+  /* ?p=nutrition only: a styled title above the steps. */
+  .head { display: none; }
+  .titled .head { display: block; text-align: center; margin-bottom: 30px; }
+  .head .eyebrow { color: var(--terracotta); margin-bottom: 10px; }
+  .head em { font-style: italic; color: var(--blue); }
+
   /* ================= Mobile: swipeable cards, full text ================= */
   @media (max-width: 749.98px) {
     .wrap { min-height: 0 !important; padding: 4px 0 10px; }
@@ -156,6 +162,10 @@
 
 <div class="wrap locked" style="min-height:400px" data-fit>
   <div class="shell">
+    <div class="head">
+      <p class="eyebrow">Using your insurance</p>
+      <div class="h2">Three simple <em>steps</em></div>
+    </div>
     <div class="grid rail" id="rail">
 
       <div class="step" data-reveal data-reveal-delay="0">
@@ -199,6 +209,17 @@
   </div>
 </div>
 
+<script>
+  /* ?p=nutrition (/nutritional-therapy-services): title shown, and the wording of
+     the insurance page ("many medical insurance plans", secure Zoom call). */
+  (function () {
+    if (new URLSearchParams(location.search).get('p') !== 'nutrition') return;
+    document.body.classList.add('titled');
+    var p = document.querySelectorAll('.step .p2');
+    p[2].textContent = 'Work one-on-one with Tanya on a secure, HIPAA-compliant Zoom call from home, work, or wherever you are in the U.S.';
+    document.querySelector('.note').textContent = 'Many medical insurance plans cover dietitian services. Insurance coverage in partnership with Fay.';
+  })();
+</script>
 <script>
   (function () {
     var rail = document.getElementById('rail');

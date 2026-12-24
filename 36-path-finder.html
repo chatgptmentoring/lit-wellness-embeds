@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, indexifembedded">
+<title>LIT Wellness — Find Your Coaching Path</title>
+
+<!--
+  PATH FINDER — /nutritional-therapy-services (Nutrition Services).
+  Pick the line that sounds most like you, and the card shows where to start.
+  A shortcut only: the page's native "Choose Your Coaching Path" text
+  describes and links the same four services, and the native heading
+  "Not Sure Which Option Is Right For You?" sits right above this band.
+
+  Nothing is stored or sent. It is a menu, not a health assessment, so keep
+  the wording that way.
+
+  SIZE: see README. The band paints itself white. All cards share one grid
+  cell, so the height never changes when a different line is picked.
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  html { background: #FFFFFF !important; }
+  html, body { min-height: 100%; }
+  body { background: transparent; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; }
+  body > .wrap { width: 100%; }
+  .wrap { padding: 16px 0; }
+
+  .layout { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 28px; align-items: stretch; }
+
+  .ask { font-weight: 700; font-size: 16px; color: var(--ink); margin-bottom: 14px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .opt {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 74px;
+    padding: 12px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    background: var(--white);
+    font: 600 16px/1.35 var(--font-body);
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+    transition: border-color .2s var(--ease), background-color .2s var(--ease), color .2s var(--ease);
+  }
+  .opt i { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 2px solid var(--tan); background: var(--white); transition: border .2s var(--ease); }
+  .opt:hover { border-color: var(--blue); }
+  .opt:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 2px; }
+  .opt[aria-checked="true"] { border-color: var(--blue); background: var(--blue-wash); }
+  .opt[aria-checked="true"] i { border: 6px solid var(--blue); }
+
+  .cards { display: grid; }
+  .card {
+    grid-area: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 34px 30px;
+    border-radius: 20px;
+    background: var(--blue-deep);
+    color: var(--white);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity .3s var(--ease);
+  }
+  .card.on { visibility: visible; opacity: 1; }
+  .card .eyebrow { color: var(--tan); margin-bottom: 12px; }
+  .name { font-family: var(--font-display); font-size: 30px; line-height: 1.18; color: var(--white); }
+  .what { margin-top: 12px; color: #D5DEE6; font-size: 16px; line-height: 1.6; }
+  .pts { list-style: none; margin: 16px 0 24px; padding: 0; display: grid; gap: 8px; }
+  .pts li { display: flex; gap: 10px; font-size: 15.5px; line-height: 1.45; color: var(--white); }
+  .pts svg { width: 18px; height: 18px; flex: none; margin-top: 2px; fill: none; stroke: var(--tan); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .go {
+    margin-top: auto;
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 22px;
+    border-radius: 10px;
+    background: var(--terracotta);
+    color: var(--white);
+    font: 700 16px/1.2 var(--font-body);
+    text-decoration: none;
+    transition: filter .2s var(--ease);
+  }
+  .go:hover { filter: brightness(1.08); }
+  .go:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+  .go svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+  @media (max-width: 749px) {
+    .wrap { padding: 8px 0; }
+    .layout { grid-template-columns: 1fr; gap: 16px; }
+    .ask { font-size: 15.5px; margin-bottom: 10px; }
+    .opts { grid-template-columns: 1fr; gap: 7px; }
+    .opt { min-height: 46px; padding: 9px 13px; font-size: 15px; border-radius: 12px; }
+    .card { padding: 22px 20px 22px; border-radius: 16px; }
+    .name { font-size: 24px; }
+    .what { font-size: 15px; line-height: 1.5; margin-top: 8px; }
+    .pts { margin: 12px 0 18px; gap: 6px; }
+    .pts li { font-size: 14.5px; }
+    .go { align-self: stretch; justify-content: center; padding: 13px 12px; font-size: 15px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .card, .opt, .opt i { transition: none; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="shell">
+    <div class="layout">
+      <div>
+        <p class="ask" id="ask">What sounds most like you?</p>
+        <div class="opts" role="radiogroup" aria-labelledby="ask"></div>
+      </div>
+      <div class="cards" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var SITE = 'https://www.litwellnesssolutions.com';
+  /* Wording comes from the page's own service descriptions. */
+  var CARDS = {
+    therapy: ['Nutrition Therapy & Wellness Coaching', 'Personal, one-on-one support with a registered dietitian.',
+      ['Medical nutrition concerns', 'Health and wellness goals', 'Sustainable lifestyle change'], 'Explore this path', '/individualcoaching'],
+    mindful: ['Mindful Eating Coaching', 'Break free from dieting and build a healthier relationship with food.',
+      ['Less guilt and shame around food', 'Tools for emotional eating', 'Mindful and intuitive eating skills'], 'Explore this path', '/mindful-eating-freedom'],
+    sports: ['Sports Nutrition Coaching', 'Fuel your training and gain a competitive edge.',
+      ['Energy and fueling strategies', 'A hydration plan', 'Recovery and competition prep'], 'Explore this path', '/sports-nutrition-coaching'],
+    learn: ['Self-Paced eLearning Programs', 'Expert guidance you can follow anytime, anywhere.',
+      ['Learn at your own pace', 'Practical tools and resources', 'Affordable, convenient options'], 'Explore this path', '/elearning'],
+    insurance: ['Insurance-Covered Counseling', 'Many medical insurance plans cover dietitian services.',
+      ['Check your plan in a couple of minutes', 'See what your plan covers', 'Self-pay options if it isn’t a fit'], 'See how it works', '/insurance-coverage'],
+    talk: ['A Free Consultation', 'Not sure yet? That’s fine. Talk it through with Tanya first.',
+      ['Free and no-pressure', 'Share your goals and questions', 'Find the path that fits you'], 'Book Free Consultation', '/contact']
+  };
+  var OPTS = [
+    ['I’m managing a health condition', 'therapy'],
+    ['I want one-on-one support', 'therapy'],
+    ['I’m tired of dieting', 'mindful'],
+    ['I eat when I’m stressed or upset', 'mindful'],
+    ['I train or compete', 'sports'],
+    ['I’d like to learn on my own schedule', 'learn'],
+    ['I’d like to use my insurance', 'insurance'],
+    ['I’m not sure yet', 'talk']
+  ];
+  var esc = function (t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+  var box = document.querySelector('.opts'), cards = document.querySelector('.cards');
+
+  cards.innerHTML = Object.keys(CARDS).map(function (k) {
+    var c = CARDS[k];
+    return '<div class="card" data-k="' + k + '"><p class="eyebrow">A good place to start</p><div class="name">' + esc(c[0]) +
+      '</div><p class="what">' + esc(c[1]) + '</p><ul class="pts">' + c[2].map(function (p) {
+        return '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' + esc(p) + '</li>';
+      }).join('') + '</ul><a class="go" target="_top" href="' + SITE + c[4] + '"' +
+      (c[3] === 'Explore this path' ? ' aria-label="Explore ' + esc(c[0]) + '"' : '') + '>' + esc(c[3]) +
+      ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>';
+  }).join('');
+  box.innerHTML = OPTS.map(function (o) {
+    return '<button type="button" class="opt" role="radio" data-k="' + o[1] + '"><i aria-hidden="true"></i><span>' + esc(o[0]) + '</span></button>';
+  }).join('');
+
+  var opts = [].slice.call(box.children);
+  function pick(i, focus) {
+    opts.forEach(function (b, n) { b.setAttribute('aria-checked', n === i); b.tabIndex = n === i ? 0 : -1; });
+    [].forEach.call(cards.children, function (c) { c.classList.toggle('on', c.getAttribute('data-k') === OPTS[i][1]); });
+    if (focus) opts[i].focus();
+  }
+  opts.forEach(function (b, i) {
+    b.addEventListener('click', function () { pick(i); });
+    b.addEventListener('keydown', function (e) {
+      var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (d) { e.preventDefault(); pick((i + d + opts.length) % opts.length, true); }
+    });
+  });
+  pick(0);
+})();
+</script>
+<script src="shared/embed.js"></script>
+</body>
+</html>
