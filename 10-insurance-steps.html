@@ -98,7 +98,10 @@
 
   .rail-nav { display: none; }
 
-  /* ?p=nutrition only: a styled title above the steps. */
+  /* ?p=nutrition only: a styled title above the steps, on its own white. The body
+     fills the box, so a centred band is never cut at the bottom. */
+  html.white { background: #FFFFFF !important; }
+  body.titled { min-height: 100vh; }
   .head { display: none; }
   .titled .head { display: block; text-align: center; margin-bottom: 30px; }
   .head .eyebrow { color: var(--terracotta); margin-bottom: 10px; }
@@ -215,6 +218,7 @@
   (function () {
     if (new URLSearchParams(location.search).get('p') !== 'nutrition') return;
     document.body.classList.add('titled');
+    document.documentElement.classList.add('white');
     var p = document.querySelectorAll('.step .p2');
     p[2].textContent = 'Work one-on-one with Tanya on a secure, HIPAA-compliant Zoom call from home, work, or wherever you are in the U.S.';
     document.querySelector('.note').textContent = 'Many medical insurance plans cover dietitian services. Insurance coverage in partnership with Fay.';
